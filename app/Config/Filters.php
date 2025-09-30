@@ -34,7 +34,7 @@ class Filters extends BaseFilters
         'forcehttps'    => ForceHTTPS::class,
         'pagecache'     => PageCache::class,
         'performance'   => PerformanceMetrics::class,
-        'kors' => \App\Filters\Kors::class,
+        // 'session'   => CodeIgniter\Filter\session::class,
     ];
 
     /**
@@ -52,7 +52,7 @@ class Filters extends BaseFilters
      */
     public array $required = [
         'before' => [
-            'kors',
+            'cors',
             'forcehttps', // Force Global Secure Requests
             'pagecache',  // Web Page Caching
         ],
@@ -74,7 +74,7 @@ class Filters extends BaseFilters
      */
     public array $globals = [
         'before' => [
-            'kors',
+            'cors',
             // 'honeypot',
             // 'csrf',
             // 'invalidchars',
@@ -98,7 +98,12 @@ class Filters extends BaseFilters
      *
      * @var array<string, list<string>>
      */
-    public array $methods = [];
+    public array $methods = [
+        'POST' => [
+            'cors'
+        ]
+    ];
+    
 
     /**
      * List of filter aliases that should run on any
@@ -109,5 +114,7 @@ class Filters extends BaseFilters
      *
      * @var array<string, array<string, list<string>>>
      */
-    public array $filters = [];
+    public array $filters = [
+        // 'session' => ['before' => ['EventsApi/*']]
+    ];
 }

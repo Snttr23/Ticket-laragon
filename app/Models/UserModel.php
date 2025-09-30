@@ -8,7 +8,7 @@ class UserModel extends Model{
     protected $primaryKey = 'id';
     protected $allowedFields = ['email', 'nom', 'prenom', 'password'];
 
-    public function getUserById($id){
-        return $this->find($id);
+    public function getUserByEmail($email){
+        return $this->where(['email' => $email])->first();
     }
 }
