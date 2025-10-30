@@ -1,0 +1,380 @@
+DEBUG - 2025-10-29 09:30:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 09:30:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 09:34:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 10:12:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 10:13:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 10:14:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 10:17:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 10:20:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 10:21:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 10:24:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 10:25:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-29 12:50:59 --> === Début création événement ===
+INFO - 2025-10-29 12:50:59 --> Auth header reçu
+CRITICAL - 2025-10-29 12:50:59 --> Error: Class "App\Controllers\JWT" not found
+[Method: POST, Route: EventsApi/createEvent]
+in APPPATH\Controllers\EventsApi.php on line 41.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EventsApi->createEvent()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EventsApi))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+INFO - 2025-10-29 12:52:38 --> === Début création événement ===
+INFO - 2025-10-29 12:52:38 --> Auth header reçu
+INFO - 2025-10-29 12:52:38 --> Token valide - Organizer ID: IdUser
+INFO - 2025-10-29 12:52:38 --> Données POST reçues: {"titre":"Aza adino","date":"2025-10-29","heure":"15:39","lieu":"Ankats","nbrPlace":"100","prix":"5000","descri":"Concerto","imgPath":""}
+INFO - 2025-10-29 12:52:38 --> Image uploadée: ImgEvent/1761742358_4699c936eed34c4bdc0c.png
+INFO - 2025-10-29 12:52:38 --> Données à insérer: {"organizer_id":"IdUser","titre":"Aza adino","date":"2025-10-29","heure":"15:39","lieu":"Ankats","nombre_place":"100","prix":"5000","description":"Concerto","img_path":"ImgEvent\/1761742358_4699c936eed34c4bdc0c.png"}
+CRITICAL - 2025-10-29 12:52:39 --> CodeIgniter\Database\Exceptions\DataException: There is no data to insert.
+[Method: POST, Route: EventsApi/createEvent]
+in SYSTEMPATH\BaseModel.php on line 824.
+ 1 SYSTEMPATH\BaseModel.php(824): CodeIgniter\Database\Exceptions\DataException::forEmptyDataset('insert')
+ 2 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([], true)
+ 3 APPPATH\Controllers\EventsApi.php(119): CodeIgniter\Model->insert([...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EventsApi->createEvent()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EventsApi))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+INFO - 2025-10-29 13:01:05 --> === Début création événement ===
+INFO - 2025-10-29 13:01:05 --> Auth header reçu
+INFO - 2025-10-29 13:01:05 --> Token valide - Organizer ID: IdUser
+INFO - 2025-10-29 13:01:05 --> Données POST reçues: {"titre":"Aza adino","date":"2025-10-29","heure":"15:39","lieu":"Ankats","nbrPlace":"100","prix":"5000","descri":"Concerto","imgPath":""}
+INFO - 2025-10-29 13:01:05 --> Image uploadée: ImgEvent/1761742865_2f157a9e8bc7eee6ccab.png
+INFO - 2025-10-29 13:01:05 --> Données à insérer: {"id_organizer":"IdUser","titre_ev":"Aza adino","date_ev":"2025-10-29","heure_ev":"15:39","lieu_ev":"Ankats","place_ev":"100","prix_ev":"5000","descri_ev":"Concerto","img_ev":"ImgEvent\/1761742865_2f157a9e8bc7eee6ccab.png"}
+ERROR - 2025-10-29 13:01:05 --> Erreurs de validation: {"titre_ev":"The titre_ev field is required.","date_ev":"The date_ev field is required.","heure_ev":"The heure_ev field is required.","lieu_ev":"The lieu_ev field is required."}
+INFO - 2025-10-29 13:07:00 --> === Début création événement ===
+INFO - 2025-10-29 13:07:00 --> Auth header reçu
+INFO - 2025-10-29 13:07:00 --> Token valide - Organizer ID: IdUser
+INFO - 2025-10-29 13:07:00 --> Données POST reçues: {"titre":"Aza adino","date":"2025-10-29","heure":"15:39","lieu":"Ankats","nbrPlace":"100","prix":"5000","descri":"Concerto","imgPath":""}
+INFO - 2025-10-29 13:07:00 --> Image uploadée: ImgEvent/1761743220_95436446612958bb1fac.png
+INFO - 2025-10-29 13:07:00 --> Données à insérer: {"id_organizer":"IdUser","titre_ev":"Aza adino","date_ev":"2025-10-29","heure_ev":"15:39","lieu_ev":"Ankats","place_ev":"100","prix_ev":"5000","descri_ev":"Concerto","img_ev":"ImgEvent\/1761743220_95436446612958bb1fac.png"}
+ERROR - 2025-10-29 13:07:00 --> Erreurs de validation: {"titre_ev":"The titre_ev field is required.","date_ev":"The date_ev field is required.","heure_ev":"The heure_ev field is required.","lieu_ev":"The lieu_ev field is required."}
+DEBUG - 2025-10-29 15:40:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 16:39:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-29 16:42:06 --> === Début création événement ===
+INFO - 2025-10-29 16:42:06 --> Auth header reçu
+INFO - 2025-10-29 16:42:06 --> Token valide - Organizer ID: IdUser
+INFO - 2025-10-29 16:42:06 --> Données POST reçues: {"titre":"Aza adino","date":"2025-10-29","heure":"14:00","lieu":"Ankatso","nbrPlace":"100","prix":"5000","descri":"Concert","imgPath":""}
+INFO - 2025-10-29 16:42:06 --> Image uploadée: ImgEvent/1761756126_07d598ff0450a4a5dd91.jpg
+INFO - 2025-10-29 16:42:06 --> Données à insérer: {"id_organizer":"IdUser","titre_ev":"Aza adino","date_ev":"2025-10-29","heure_ev":"14:00","lieu_ev":"Ankatso","place_ev":"100","prix_ev":"5000","descri_ev":"Concert","img_ev":"ImgEvent\/1761756126_07d598ff0450a4a5dd91.jpg"}
+ERROR - 2025-10-29 16:42:06 --> Erreurs de validation: {"titre_ev":"The titre_ev field is required.","date_ev":"The date_ev field is required.","heure_ev":"The heure_ev field is required.","lieu_ev":"The lieu_ev field is required."}
+INFO - 2025-10-29 16:48:49 --> === Début création événement ===
+ERROR - 2025-10-29 16:48:49 --> Header Authorization manquant
+INFO - 2025-10-29 16:53:39 --> === Début création événement ===
+ERROR - 2025-10-29 16:53:39 --> userId manquant
+INFO - 2025-10-29 16:53:44 --> === Début création événement ===
+ERROR - 2025-10-29 16:53:44 --> userId manquant
+INFO - 2025-10-29 16:53:45 --> === Début création événement ===
+ERROR - 2025-10-29 16:53:45 --> userId manquant
+INFO - 2025-10-29 16:53:45 --> === Début création événement ===
+ERROR - 2025-10-29 16:53:45 --> userId manquant
+INFO - 2025-10-29 16:53:45 --> === Début création événement ===
+ERROR - 2025-10-29 16:53:45 --> userId manquant
+INFO - 2025-10-29 16:53:54 --> === Début création événement ===
+ERROR - 2025-10-29 16:53:54 --> userId manquant
+INFO - 2025-10-29 16:53:54 --> === Début création événement ===
+ERROR - 2025-10-29 16:53:54 --> userId manquant
+INFO - 2025-10-29 16:55:21 --> === Début création événement ===
+ERROR - 2025-10-29 16:55:21 --> userId manquant
+INFO - 2025-10-29 16:56:24 --> === Début création événement ===
+ERROR - 2025-10-29 16:56:24 --> userId manquant
+INFO - 2025-10-29 16:57:35 --> === Début création événement ===
+CRITICAL - 2025-10-29 16:57:35 --> ErrorException: Undefined variable $organizerId
+[Method: POST, Route: EventsApi/createEvent]
+in APPPATH\Controllers\EventsApi.php on line 44.
+ 1 APPPATH\Controllers\EventsApi.php(44): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $organizerId', 'C:\\laragon\\www\\app\\Controllers\\EventsApi.php', 44)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EventsApi->createEvent()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EventsApi))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-29 17:01:15 --> ParseError: syntax error, unexpected token "public"
+[Method: POST, Route: EventsApi/createEvent]
+in APPPATH\Controllers\EventsApi.php on line 139.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\app\\Controllers\\EventsApi.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\EventsApi')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\EventsApi')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\EventsApi', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-29 17:01:23 --> ParseError: syntax error, unexpected token "public"
+[Method: POST, Route: EventsApi/createEvent]
+in APPPATH\Controllers\EventsApi.php on line 139.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\app\\Controllers\\EventsApi.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\EventsApi')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\EventsApi')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\EventsApi', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-29 17:01:24 --> ParseError: syntax error, unexpected token "public"
+[Method: POST, Route: EventsApi/createEvent]
+in APPPATH\Controllers\EventsApi.php on line 139.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\app\\Controllers\\EventsApi.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\EventsApi')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\EventsApi')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\EventsApi', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-29 17:01:24 --> ParseError: syntax error, unexpected token "public"
+[Method: POST, Route: EventsApi/createEvent]
+in APPPATH\Controllers\EventsApi.php on line 139.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\app\\Controllers\\EventsApi.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\EventsApi')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\EventsApi')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\EventsApi', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+INFO - 2025-10-29 17:02:31 --> === Début création événement ===
+INFO - 2025-10-29 17:02:31 --> userId  reçu 9
+INFO - 2025-10-29 17:02:31 --> Données POST reçues: {"userId":"9","titre":"Aza adino","date":"2025-10-29","heure":"14:00","lieu":"Ankatso","nbrPlace":"100","prix":"5000","descri":"Concert","imgPath":""}
+INFO - 2025-10-29 17:02:31 --> Image uploadée: ImgEvent/1761757351_66f1ccd24d83c3427c79.jpg
+CRITICAL - 2025-10-29 17:02:31 --> ErrorException: Undefined variable $organizerId
+[Method: POST, Route: EventsApi/createEvent]
+in APPPATH\Controllers\EventsApi.php on line 63.
+ 1 APPPATH\Controllers\EventsApi.php(63): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $organizerId', 'C:\\laragon\\www\\app\\Controllers\\EventsApi.php', 63)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EventsApi->createEvent()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EventsApi))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+INFO - 2025-10-29 17:04:20 --> === Début création événement ===
+INFO - 2025-10-29 17:04:20 --> userId  reçu 9
+INFO - 2025-10-29 17:04:20 --> Données POST reçues: {"userId":"9","titre":"Aza adino","date":"2025-10-29","heure":"14:00","lieu":"Ankatso","nbrPlace":"100","prix":"5000","descri":"Concert","imgPath":""}
+INFO - 2025-10-29 17:04:20 --> Image uploadée: ImgEvent/1761757460_b65fb727cc13971b9d13.jpg
+INFO - 2025-10-29 17:04:20 --> Données à insérer: {"id_organizer":"9","titre_ev":"Aza adino","date_ev":"2025-10-29","heure_ev":"14:00","lieu_ev":"Ankatso","place_ev":"100","prix_ev":"5000","descri_ev":"Concert","img_ev":"ImgEvent\/1761757460_b65fb727cc13971b9d13.jpg"}
+ERROR - 2025-10-29 17:04:20 --> Erreurs de validation: {"titre_ev":"The titre_ev field is required.","date_ev":"The date_ev field is required.","heure_ev":"The heure_ev field is required.","lieu_ev":"The lieu_ev field is required."}
+INFO - 2025-10-29 17:28:46 --> === Début création événement ===
+INFO - 2025-10-29 17:28:46 --> userId  reçu 9
+INFO - 2025-10-29 17:28:46 --> Données POST reçues: {"userId":"9","titre":"Aza adino","date":"2025-10-29","heure":"14:00","lieu":"Ankatso","nbrPlace":"100","prix":"5000","descri":"Concert","imgPath":""}
+INFO - 2025-10-29 17:28:46 --> Image uploadée: ImgEvent/1761758926_4d5c8230e1f7fc02a87d.jpg
+INFO - 2025-10-29 17:28:46 --> Données à insérer: {"id_organizer":"9","titre_ev":"Aza adino","date_ev":"2025-10-29","heure_ev":"14:00","lieu_ev":"Ankatso","place_ev":"100","prix_ev":"5000","descri_ev":"Concert","img_ev":"ImgEvent\/1761758926_4d5c8230e1f7fc02a87d.jpg"}
+ERROR - 2025-10-29 17:28:46 --> Erreurs de validation: {"titre_ev":"The titre_ev field is required.","date_ev":"The date_ev field is required.","heure_ev":"The heure_ev field is required.","lieu_ev":"The lieu_ev field is required."}
+INFO - 2025-10-29 17:33:13 --> === Début création événement ===
+INFO - 2025-10-29 17:33:13 --> userId  reçu 9
+INFO - 2025-10-29 17:33:13 --> Données POST reçues: {"userId":"9","titre":"Aza adino","date":"2025-10-29","heure":"14:00","lieu":"Ankatso","nbrPlace":"100","prix":"5000","descri":"Concert","imgPath":""}
+INFO - 2025-10-29 17:33:13 --> Image uploadée: ImgEvent/1761759193_09b3248f1ff11a29a3dd.jpg
+INFO - 2025-10-29 17:33:13 --> Données à insérer: {"id_organizer":"9","titre":null,"date":null,"heure":null,"lieu":null,"place":null,"prix":null,"descri":null,"imgPath":"ImgEvent\/1761759193_09b3248f1ff11a29a3dd.jpg"}
+INFO - 2025-10-29 17:33:13 --> Événement créé avec succès - ID: 1
+INFO - 2025-10-29 17:34:20 --> === Début création événement ===
+INFO - 2025-10-29 17:34:20 --> userId  reçu 9
+INFO - 2025-10-29 17:34:20 --> Données POST reçues: {"userId":"9","titre":"Aza adino","date":"2025-10-15","heure":"18:33","lieu":"Ankatso","nbrPlace":"200","prix":"5000","descri":"Conference","imgPath":""}
+INFO - 2025-10-29 17:34:20 --> Image uploadée: ImgEvent/1761759260_19b0495f706d99476442.jpg
+INFO - 2025-10-29 17:34:20 --> Données à insérer: {"id_organizer":"9","titre":null,"date":null,"heure":null,"lieu":null,"place":null,"prix":null,"descri":null,"imgPath":"ImgEvent\/1761759260_19b0495f706d99476442.jpg"}
+INFO - 2025-10-29 17:34:20 --> Événement créé avec succès - ID: 2
+DEBUG - 2025-10-29 18:19:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-29 18:34:11 --> === Début création événement ===
+INFO - 2025-10-29 18:34:11 --> userId  reçu 9
+INFO - 2025-10-29 18:34:11 --> Données POST reçues: {"userId":"9","titre":"Mitapolaka","date":"2025-11-01","heure":"15:15","lieu":"Antanimena","nbrPlace":"100","prix":"8000","descri":"Dancehall","imgPath":""}
+INFO - 2025-10-29 18:34:11 --> Image uploadée: ImgEvent/1761762851_e9c830a77d08fc941096.jpg
+INFO - 2025-10-29 18:34:11 --> Données à insérer: {"id_organizer":"9","titre":null,"date":null,"heure":null,"lieu":null,"place":null,"prix":null,"descri":null,"imgPath":"ImgEvent\/1761762851_e9c830a77d08fc941096.jpg"}
+INFO - 2025-10-29 18:34:11 --> Événement créé avec succès - ID: 3
+INFO - 2025-10-29 18:41:22 --> === Début création événement ===
+INFO - 2025-10-29 18:41:22 --> userId  reçu 9
+INFO - 2025-10-29 18:41:22 --> Données POST reçues: {"userId":"9","titre":"Mitapolaka","date":"2025-11-01","heure":"15:15","lieu":"Antanimena","nbrPlace":"100","prix":"8000","descri":"Dancehall","imgPath":""}
+INFO - 2025-10-29 18:41:22 --> Image uploadée: ImgEvent/1761763282_2deb5d2a349881016496.jpg
+INFO - 2025-10-29 18:41:22 --> Données à insérer: {"id_organizer":"9","titre_ev":"Mitapolaka","date_ev":"2025-11-01","heure_ev":"15:15","lieu_ev":"Antanimena","place_ev":null,"prix_ev":"8000","descri_ev":"Dancehall","imgPath":"ImgEvent\/1761763282_2deb5d2a349881016496.jpg"}
+ERROR - 2025-10-29 18:41:22 --> mysqli_sql_exception: Column 'place_ev' cannot be null in C:\laragon\www\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\laragon\www\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ev...', 0)
+#1 C:\laragon\www\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ev...')
+#2 C:\laragon\www\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ev...')
+#3 C:\laragon\www\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ev...', Array, false)
+#4 C:\laragon\www\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\laragon\www\system\BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 C:\laragon\www\system\Model.php(797): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\laragon\www\app\Controllers\EventsApi.php(94): CodeIgniter\Model->insert(Array)
+#8 C:\laragon\www\system\CodeIgniter.php(933): App\Controllers\EventsApi->createEvent()
+#9 C:\laragon\www\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EventsApi))
+#10 C:\laragon\www\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\laragon\www\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\laragon\www\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\laragon\www\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\laragon\www\system\rewrite.php(44): require_once('C:\\laragon\\www\\...')
+#15 {main}
+CRITICAL - 2025-10-29 18:41:22 --> CodeIgniter\Database\Exceptions\DatabaseException: Column 'place_ev' cannot be null
+[Method: POST, Route: EventsApi/createEvent]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `event` (`id_organizer`, `titre_ev`, `date_ev`, `heure_ev`, `lieu_ev`, `place_ev`, `prix_ev`, `descri_ev`) VALUES (:id_organizer:, :titre_ev:, :date_ev:, :heure_ev:, :lieu_ev:, :place_ev:, :prix_ev:, :descri_ev:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\EventsApi.php(94): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EventsApi->createEvent()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EventsApi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-29 18:41:22 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Column 'place_ev' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `event` (`id_organizer`, `titre_ev`, `date_ev`, `heure_ev`, `lieu_ev`, `place_ev`, `prix_ev`, `descri_ev`) VALUES (\'9\', \'Mitapolaka\', \'2025-11-01\', \'15:15\', \'Antanimena\', NULL, \'8000\', \'Dancehall\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `event` (`id_organizer`, `titre_ev`, `date_ev`, `heure_ev`, `lieu_ev`, `place_ev`, `prix_ev`, `descri_ev`) VALUES (\'9\', \'Mitapolaka\', \'2025-11-01\', \'15:15\', \'Antanimena\', NULL, \'8000\', \'Dancehall\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `event` (`id_organizer`, `titre_ev`, `date_ev`, `heure_ev`, `lieu_ev`, `place_ev`, `prix_ev`, `descri_ev`) VALUES (:id_organizer:, :titre_ev:, :date_ev:, :heure_ev:, :lieu_ev:, :place_ev:, :prix_ev:, :descri_ev:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\EventsApi.php(94): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EventsApi->createEvent()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EventsApi))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-29 18:41:22 --> [Caused by] mysqli_sql_exception: Column 'place_ev' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `event` (`id_organizer`, `titre_ev`, `date_ev`, `heure_ev`, `lieu_ev`, `place_ev`, `prix_ev`, `descri_ev`) VALUES (\'9\', \'Mitapolaka\', \'2025-11-01\', \'15:15\', \'Antanimena\', NULL, \'8000\', \'Dancehall\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `event` (`id_organizer`, `titre_ev`, `date_ev`, `heure_ev`, `lieu_ev`, `place_ev`, `prix_ev`, `descri_ev`) VALUES (\'9\', \'Mitapolaka\', \'2025-11-01\', \'15:15\', \'Antanimena\', NULL, \'8000\', \'Dancehall\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `event` (`id_organizer`, `titre_ev`, `date_ev`, `heure_ev`, `lieu_ev`, `place_ev`, `prix_ev`, `descri_ev`) VALUES (\'9\', \'Mitapolaka\', \'2025-11-01\', \'15:15\', \'Antanimena\', NULL, \'8000\', \'Dancehall\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `event` (`id_organizer`, `titre_ev`, `date_ev`, `heure_ev`, `lieu_ev`, `place_ev`, `prix_ev`, `descri_ev`) VALUES (:id_organizer:, :titre_ev:, :date_ev:, :heure_ev:, :lieu_ev:, :place_ev:, :prix_ev:, :descri_ev:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\EventsApi.php(94): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EventsApi->createEvent()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EventsApi))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+INFO - 2025-10-29 18:42:07 --> === Début création événement ===
+INFO - 2025-10-29 18:42:07 --> userId  reçu 9
+INFO - 2025-10-29 18:42:07 --> Données POST reçues: {"userId":"9","titre":"Mitapolaka","date":"2025-11-01","heure":"15:15","lieu":"Antanimena","nbrPlace":"100","prix":"8000","descri":"Dancehall","imgPath":""}
+INFO - 2025-10-29 18:42:07 --> Image uploadée: ImgEvent/1761763327_41860d511110bd35d32c.jpg
+INFO - 2025-10-29 18:42:07 --> Données à insérer: {"id_organizer":"9","titre_ev":"Mitapolaka","date_ev":"2025-11-01","heure_ev":"15:15","lieu_ev":"Antanimena","place_ev":"100","prix_ev":"8000","descri_ev":"Dancehall","imgPath":"ImgEvent\/1761763327_41860d511110bd35d32c.jpg"}
+INFO - 2025-10-29 18:42:07 --> Événement créé avec succès - ID: 4
+CRITICAL - 2025-10-29 18:42:07 --> ErrorException: Undefined array key "titre"
+[Method: POST, Route: EventsApi/createEvent]
+in APPPATH\Controllers\EventsApi.php on line 103.
+ 1 APPPATH\Controllers\EventsApi.php(103): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "titre"', 'C:\\laragon\\www\\app\\Controllers\\EventsApi.php', 103)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EventsApi->createEvent()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EventsApi))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+INFO - 2025-10-29 18:43:48 --> === Début création événement ===
+INFO - 2025-10-29 18:43:48 --> userId  reçu 9
+INFO - 2025-10-29 18:43:48 --> Données POST reçues: {"userId":"9","titre":"Mitapolaka","date":"2025-11-01","heure":"15:15","lieu":"Antanimena","nbrPlace":"100","prix":"8000","descri":"Dancehall","imgPath":""}
+INFO - 2025-10-29 18:43:48 --> Image uploadée: ImgEvent/1761763428_ac2688c2b20aa011064b.jpg
+INFO - 2025-10-29 18:43:48 --> Données à insérer: {"id_organizer":"9","titre_ev":"Mitapolaka","date_ev":"2025-11-01","heure_ev":"15:15","lieu_ev":"Antanimena","place_ev":"100","prix_ev":"8000","descri_ev":"Dancehall","imgPath":"ImgEvent\/1761763428_ac2688c2b20aa011064b.jpg"}
+ERROR - 2025-10-29 18:43:48 --> Erreurs de validation: {"titre_ev":"The titre_ev field is required.","date_ev":"The date_ev field is required.","heure_ev":"The heure_ev field is required.","lieu_ev":"The lieu_ev field is required."}
+INFO - 2025-10-29 18:46:43 --> === Début création événement ===
+INFO - 2025-10-29 18:46:43 --> userId  reçu 9
+INFO - 2025-10-29 18:46:43 --> Données POST reçues: {"userId":"9","titre":"Mitapolaka","date":"2025-11-01","heure":"15:15","lieu":"Antanimena","nbrPlace":"100","prix":"8000","descri":"Dancehall","imgPath":""}
+INFO - 2025-10-29 18:46:43 --> Image uploadée: ImgEvent/1761763603_01882b959059abfc4b9a.jpg
+INFO - 2025-10-29 18:46:43 --> Données à insérer: {"id_organizer":"9","titre_ev":"Mitapolaka","date_ev":"2025-11-01","heure_ev":"15:15","lieu_ev":"Antanimena","place_ev":"100","prix_ev":"8000","descri_ev":"Dancehall","imgPath":"ImgEvent\/1761763603_01882b959059abfc4b9a.jpg"}
+ERROR - 2025-10-29 18:46:43 --> Erreurs de validation: {"titre_ev":"The titre_ev field is required.","date_ev":"The date_ev field is required.","heure_ev":"The heure_ev field is required.","lieu_ev":"The lieu_ev field is required."}
+INFO - 2025-10-29 18:47:09 --> === Début création événement ===
+INFO - 2025-10-29 18:47:09 --> userId  reçu 9
+INFO - 2025-10-29 18:47:09 --> Données POST reçues: {"userId":"9","titre":"Mitapolaka","date":"2025-11-01","heure":"15:15","lieu":"Antanimena","nbrPlace":"100","prix":"8000","descri":"Dancehall","imgPath":""}
+INFO - 2025-10-29 18:47:09 --> Image uploadée: ImgEvent/1761763629_530f44a2856750da0a1a.jpg
+INFO - 2025-10-29 18:47:09 --> Données à insérer: {"id_organizer":"9","titre_ev":"Mitapolaka","date_ev":"2025-11-01","heure_ev":"15:15","lieu_ev":"Antanimena","place_ev":"100","prix_ev":"8000","descri_ev":"Dancehall","imgPath":"ImgEvent\/1761763629_530f44a2856750da0a1a.jpg"}
+ERROR - 2025-10-29 18:47:09 --> Erreurs de validation: {"titre_ev":"The titre_ev field is required.","date_ev":"The date_ev field is required.","heure_ev":"The heure_ev field is required.","lieu_ev":"The lieu_ev field is required."}
+INFO - 2025-10-29 18:49:17 --> === Début création événement ===
+INFO - 2025-10-29 18:49:17 --> userId  reçu 9
+INFO - 2025-10-29 18:49:17 --> Données POST reçues: {"userId":"9","titre":"Mitapolaka","date":"2025-11-01","heure":"15:15","lieu":"Antanimena","nbrPlace":"100","prix":"8000","descri":"Dancehall","imgPath":""}
+INFO - 2025-10-29 18:49:17 --> Image uploadée: ImgEvent/1761763757_fb45e4d395dcf5147050.jpg
+INFO - 2025-10-29 18:49:17 --> Données à insérer: {"id_organizer":"9","titre_ev":"Mitapolaka","date_ev":"2025-11-01","heure_ev":"15:15","lieu_ev":"Antanimena","place_ev":"100","prix_ev":"8000","descri_ev":"Dancehall","imgPath":"ImgEvent\/1761763757_fb45e4d395dcf5147050.jpg"}
+INFO - 2025-10-29 18:49:17 --> Événement créé avec succès - ID: 5
+CRITICAL - 2025-10-29 18:49:17 --> ErrorException: Undefined array key "titre"
+[Method: POST, Route: EventsApi/createEvent]
+in APPPATH\Controllers\EventsApi.php on line 103.
+ 1 APPPATH\Controllers\EventsApi.php(103): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "titre"', 'C:\\laragon\\www\\app\\Controllers\\EventsApi.php', 103)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EventsApi->createEvent()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EventsApi))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+INFO - 2025-10-29 18:49:55 --> === Début création événement ===
+INFO - 2025-10-29 18:49:55 --> userId  reçu 9
+INFO - 2025-10-29 18:49:55 --> Données POST reçues: {"userId":"9","titre":"Mitapolaka","date":"2025-11-01","heure":"15:15","lieu":"Antanimena","nbrPlace":"100","prix":"8000","descri":"Dancehall","imgPath":""}
+INFO - 2025-10-29 18:49:55 --> Image uploadée: ImgEvent/1761763795_8b331dc1fddb24e12677.jpg
+INFO - 2025-10-29 18:49:55 --> Données à insérer: {"id_organizer":"9","titre_ev":"Mitapolaka","date_ev":"2025-11-01","heure_ev":"15:15","lieu_ev":"Antanimena","place_ev":"100","prix_ev":"8000","descri_ev":"Dancehall","imgPath":"ImgEvent\/1761763795_8b331dc1fddb24e12677.jpg"}
+ERROR - 2025-10-29 18:49:55 --> Erreurs de validation: {"titre_ev":"The titre_ev field is required."}
+INFO - 2025-10-29 18:50:33 --> === Début création événement ===
+INFO - 2025-10-29 18:50:33 --> userId  reçu 9
+INFO - 2025-10-29 18:50:33 --> Données POST reçues: {"userId":"9","titre":"Mitapolaka","date":"2025-11-01","heure":"15:15","lieu":"Antanimena","nbrPlace":"100","prix":"8000","descri":"Dancehall","imgPath":""}
+INFO - 2025-10-29 18:50:33 --> Image uploadée: ImgEvent/1761763833_55455aa2ace54b3dfd1d.jpg
+INFO - 2025-10-29 18:50:33 --> Données à insérer: {"id_organizer":"9","titre_ev":"Mitapolaka","date_ev":"2025-11-01","heure_ev":"15:15","lieu_ev":"Antanimena","place_ev":"100","prix_ev":"8000","descri_ev":"Dancehall","imgPath":"ImgEvent\/1761763833_55455aa2ace54b3dfd1d.jpg"}
+INFO - 2025-10-29 18:50:33 --> Événement créé avec succès - ID: 6
+CRITICAL - 2025-10-29 18:50:33 --> ErrorException: Undefined array key "titre"
+[Method: POST, Route: EventsApi/createEvent]
+in APPPATH\Controllers\EventsApi.php on line 103.
+ 1 APPPATH\Controllers\EventsApi.php(103): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "titre"', 'C:\\laragon\\www\\app\\Controllers\\EventsApi.php', 103)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EventsApi->createEvent()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EventsApi))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+INFO - 2025-10-29 18:50:43 --> === Début création événement ===
+INFO - 2025-10-29 18:50:43 --> userId  reçu 9
+INFO - 2025-10-29 18:50:43 --> Données POST reçues: {"userId":"9","titre":"Mitapolaka","date":"2025-11-01","heure":"15:15","lieu":"Antanimena","nbrPlace":"100","prix":"8000","descri":"Dancehall","imgPath":""}
+INFO - 2025-10-29 18:50:43 --> Image uploadée: ImgEvent/1761763843_e72255bc0bda82970404.jpg
+INFO - 2025-10-29 18:50:43 --> Données à insérer: {"id_organizer":"9","titre_ev":"Mitapolaka","date_ev":"2025-11-01","heure_ev":"15:15","lieu_ev":"Antanimena","place_ev":"100","prix_ev":"8000","descri_ev":"Dancehall","imgPath":"ImgEvent\/1761763843_e72255bc0bda82970404.jpg"}
+INFO - 2025-10-29 18:50:43 --> Événement créé avec succès - ID: 7
+CRITICAL - 2025-10-29 18:50:43 --> ErrorException: Undefined array key "titre"
+[Method: POST, Route: EventsApi/createEvent]
+in APPPATH\Controllers\EventsApi.php on line 103.
+ 1 APPPATH\Controllers\EventsApi.php(103): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "titre"', 'C:\\laragon\\www\\app\\Controllers\\EventsApi.php', 103)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EventsApi->createEvent()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EventsApi))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+INFO - 2025-10-29 18:51:53 --> === Début création événement ===
+INFO - 2025-10-29 18:51:53 --> userId  reçu 9
+INFO - 2025-10-29 18:51:53 --> Données POST reçues: {"userId":"9","titre":"Mitapolaka","date":"2025-11-01","heure":"15:15","lieu":"Antanimena","nbrPlace":"100","prix":"8000","descri":"Dancehall","imgPath":""}
+INFO - 2025-10-29 18:51:53 --> Image uploadée: ImgEvent/1761763913_bec0651951b297a9c6bf.jpg
+INFO - 2025-10-29 18:51:53 --> Données à insérer: {"id_organizer":"9","titre_ev":"Mitapolaka","date_ev":"2025-11-01","heure_ev":"15:15","lieu_ev":"Antanimena","place_ev":"100","prix_ev":"8000","descri_ev":"Dancehall","imgPath":"ImgEvent\/1761763913_bec0651951b297a9c6bf.jpg"}
+ERROR - 2025-10-29 18:51:53 --> Erreurs de validation: {"titre_ev":"The titre_ev field is required."}
+DEBUG - 2025-10-29 19:05:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-29 19:06:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-29 19:25:55 --> === Début création événement ===
+INFO - 2025-10-29 19:25:55 --> userId  reçu 9
+INFO - 2025-10-29 19:25:55 --> Données POST reçues: {"userId":"9","titre":"Mitapolaka","date":"2025-10-31","heure":"16:25","lieu":"Antanimena","nbrPlace":"200","prix":"5000","descri":"Dancehall","imgPath":""}
+INFO - 2025-10-29 19:25:56 --> Image uploadée: ImgEvent/1761765956_74c6d7748d4e116035ad.png
+INFO - 2025-10-29 19:25:56 --> Données à insérer: {"id_organizer":"9","titre_ev":"Mitapolaka","date_ev":"2025-10-31","heure_ev":"16:25","lieu_ev":"Antanimena","place_ev":"200","prix_ev":"5000","descri_ev":"Dancehall","img_ev":"ImgEvent\/1761765956_74c6d7748d4e116035ad.png"}
+INFO - 2025-10-29 19:25:56 --> Événement créé avec succès - ID: 8
+INFO - 2025-10-29 19:25:56 --> Données insérer: {"id_event":"8","titre_ev":"Mitapolaka","img_ev":"ImgEvent\/1761765956_74c6d7748d4e116035ad.png","date_ev":"2025-10-31","heure_ev":"16:25:00","lieu_ev":"Antanimena","place_ev":"200","prix_ev":"5000","descri_ev":"Dancehall","id_organizer":"9"}
+INFO - 2025-10-29 19:30:28 --> === Début création événement ===
+INFO - 2025-10-29 19:30:28 --> userId  reçu 9
+INFO - 2025-10-29 19:30:28 --> Données POST reçues: {"userId":"9","titre":"Big MJ - After Birthday","date":"2025-11-07","heure":"19:30","lieu":"LaCity Ivandry","nbrPlace":"","prix":"25000","descri":"Live","imgPath":""}
+INFO - 2025-10-29 19:30:28 --> Image uploadée: ImgEvent/1761766228_326a1f016485d45ebcbb.jpg
+INFO - 2025-10-29 19:30:28 --> Données à insérer: {"id_organizer":"9","titre_ev":"Big MJ - After Birthday","date_ev":"2025-11-07","heure_ev":"19:30","lieu_ev":"LaCity Ivandry","place_ev":"","prix_ev":"25000","descri_ev":"Live","img_ev":"ImgEvent\/1761766228_326a1f016485d45ebcbb.jpg"}
+INFO - 2025-10-29 19:30:28 --> Événement créé avec succès - ID: 9
+INFO - 2025-10-29 19:30:28 --> Données insérer: {"id_event":"9","titre_ev":"Big MJ - After Birthday","img_ev":"ImgEvent\/1761766228_326a1f016485d45ebcbb.jpg","date_ev":"2025-11-07","heure_ev":"19:30:00","lieu_ev":"LaCity Ivandry","place_ev":"0","prix_ev":"25000","descri_ev":"Live","id_organizer":"9"}

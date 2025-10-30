@@ -1,0 +1,200 @@
+DEBUG - 2025-10-30 03:56:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-30 04:16:28 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 04:16:28 --> Evénement trouvés: 1
+INFO - 2025-10-30 04:18:12 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 04:18:12 --> Evénement trouvés: 1
+INFO - 2025-10-30 04:18:13 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 04:18:13 --> Evénement trouvés: 1
+INFO - 2025-10-30 04:22:24 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 04:22:24 --> Evénement trouvés: 1
+INFO - 2025-10-30 04:30:17 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 04:30:17 --> Evénement trouvés: 1
+INFO - 2025-10-30 04:30:17 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 04:30:17 --> Evénement trouvés: 1
+INFO - 2025-10-30 04:35:51 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 04:35:51 --> Evénement trouvés: 1
+INFO - 2025-10-30 04:35:51 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 04:35:51 --> Evénement trouvés: 1
+INFO - 2025-10-30 04:43:43 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 04:43:43 --> Evénement trouvés: 1
+INFO - 2025-10-30 04:43:43 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 04:43:43 --> Evénement trouvés: 1
+INFO - 2025-10-30 04:46:15 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 04:46:15 --> Evénement trouvés: 1
+INFO - 2025-10-30 04:46:15 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 04:46:15 --> Evénement trouvés: 1
+INFO - 2025-10-30 04:46:40 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 04:46:40 --> Evénement trouvés: 1
+INFO - 2025-10-30 04:46:40 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 04:46:40 --> Evénement trouvés: 1
+INFO - 2025-10-30 04:55:28 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 04:55:28 --> Evénement trouvés: 0
+INFO - 2025-10-30 04:55:28 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 04:55:28 --> Evénement trouvés: 0
+INFO - 2025-10-30 04:59:13 --> === Début création événement ===
+INFO - 2025-10-30 04:59:13 --> userId  reçu 9
+INFO - 2025-10-30 04:59:13 --> Données POST reçues: {"userId":"9","titre":"Big MJ - After Birthday","date":"2025-10-31","heure":"10:00","lieu":"LaCity Ivandry","nbrPlace":"","prix":"25000","descri":"Live","imgPath":""}
+INFO - 2025-10-30 04:59:13 --> Image uploadée: ImgEvent/1761800353_84061ac23c5b19adfb81.jpg
+INFO - 2025-10-30 04:59:13 --> Données à insérer: {"id_organizer":"9","title":null,"date":"2025-10-31","time":null,"location":null,"NbPlace":null,"price":null,"characteristic":null,"image":"ImgEvent\/1761800353_84061ac23c5b19adfb81.jpg"}
+ERROR - 2025-10-30 04:59:13 --> mysqli_sql_exception: Column 'title' cannot be null in C:\laragon\www\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\laragon\www\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ev...', 0)
+#1 C:\laragon\www\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ev...')
+#2 C:\laragon\www\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ev...')
+#3 C:\laragon\www\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ev...', Array, false)
+#4 C:\laragon\www\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\laragon\www\system\BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 C:\laragon\www\system\Model.php(797): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\laragon\www\app\Controllers\EventsApi.php(98): CodeIgniter\Model->insert(Array)
+#8 C:\laragon\www\system\CodeIgniter.php(933): App\Controllers\EventsApi->createEvent()
+#9 C:\laragon\www\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EventsApi))
+#10 C:\laragon\www\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\laragon\www\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\laragon\www\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\laragon\www\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\laragon\www\system\rewrite.php(44): require_once('C:\\laragon\\www\\...')
+#15 {main}
+CRITICAL - 2025-10-30 04:59:13 --> CodeIgniter\Database\Exceptions\DatabaseException: Column 'title' cannot be null
+[Method: POST, Route: EventsApi/createEvent]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `event` (`id_organizer`, `title`, `date`, `time`, `location`, `NbPlace`, `price`, `characteristic`, `image`) VALUES (:id_organizer:, :title:, :date:, :time:, :location:, :NbPlace:, :price:, :characteristic:, :image:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\EventsApi.php(98): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EventsApi->createEvent()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EventsApi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-30 04:59:13 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Column 'title' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `event` (`id_organizer`, `title`, `date`, `time`, `location`, `NbPlace`, `price`, `characteristic`, `image`) VALUES (\'9\', NULL, \'2025-10-31\', NULL, NULL, NULL, NULL, NULL, \'ImgEvent/1761800353_84061ac23c5b19adfb81.jpg\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `event` (`id_organizer`, `title`, `date`, `time`, `location`, `NbPlace`, `price`, `characteristic`, `image`) VALUES (\'9\', NULL, \'2025-10-31\', NULL, NULL, NULL, NULL, NULL, \'ImgEvent/1761800353_84061ac23c5b19adfb81.jpg\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `event` (`id_organizer`, `title`, `date`, `time`, `location`, `NbPlace`, `price`, `characteristic`, `image`) VALUES (:id_organizer:, :title:, :date:, :time:, :location:, :NbPlace:, :price:, :characteristic:, :image:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\EventsApi.php(98): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EventsApi->createEvent()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EventsApi))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-30 04:59:13 --> [Caused by] mysqli_sql_exception: Column 'title' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `event` (`id_organizer`, `title`, `date`, `time`, `location`, `NbPlace`, `price`, `characteristic`, `image`) VALUES (\'9\', NULL, \'2025-10-31\', NULL, NULL, NULL, NULL, NULL, \'ImgEvent/1761800353_84061ac23c5b19adfb81.jpg\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `event` (`id_organizer`, `title`, `date`, `time`, `location`, `NbPlace`, `price`, `characteristic`, `image`) VALUES (\'9\', NULL, \'2025-10-31\', NULL, NULL, NULL, NULL, NULL, \'ImgEvent/1761800353_84061ac23c5b19adfb81.jpg\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `event` (`id_organizer`, `title`, `date`, `time`, `location`, `NbPlace`, `price`, `characteristic`, `image`) VALUES (\'9\', NULL, \'2025-10-31\', NULL, NULL, NULL, NULL, NULL, \'ImgEvent/1761800353_84061ac23c5b19adfb81.jpg\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `event` (`id_organizer`, `title`, `date`, `time`, `location`, `NbPlace`, `price`, `characteristic`, `image`) VALUES (:id_organizer:, :title:, :date:, :time:, :location:, :NbPlace:, :price:, :characteristic:, :image:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\EventsApi.php(98): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EventsApi->createEvent()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EventsApi))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+INFO - 2025-10-30 05:05:56 --> === Début création événement ===
+INFO - 2025-10-30 05:05:56 --> userId  reçu 9
+INFO - 2025-10-30 05:05:56 --> Données POST reçues: {"userId":"9","title":"Big MJ - After Birthday","date":"2025-10-31","time":"10:00","location":"LaCity Ivandry","NbPlace":"","price":"25000","characteristic":"Live","image":"","titre":"q"}
+INFO - 2025-10-30 05:05:56 --> Image uploadée: ImgEvent/1761800756_29a185acc76fdb4adc3c.jpg
+INFO - 2025-10-30 05:05:56 --> Données à insérer: {"id_organizer":"9","title":"Big MJ - After Birthday","date":"2025-10-31","time":"10:00","location":"LaCity Ivandry","NbPlace":"","price":"25000","characteristic":"Live","image":"ImgEvent\/1761800756_29a185acc76fdb4adc3c.jpg"}
+INFO - 2025-10-30 05:05:57 --> Événement créé avec succès - ID: 10
+INFO - 2025-10-30 05:05:57 --> Données insérer: {"id_event":"10","title":"Big MJ - After Birthday","image":"ImgEvent\/1761800756_29a185acc76fdb4adc3c.jpg","date":"2025-10-31","time":"10:00:00","location":"LaCity Ivandry","NbPlace":"0","price":"25000","characteristic":"Live","id_organizer":"9"}
+INFO - 2025-10-30 05:07:21 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 05:07:21 --> Evénement trouvés: 1
+INFO - 2025-10-30 05:19:17 --> === Début création événement ===
+INFO - 2025-10-30 05:19:17 --> userId  reçu 9
+INFO - 2025-10-30 05:19:17 --> Données POST reçues: {"userId":"9","title":"Lion hill & LJO","date":"2025-11-10","time":"10:30","location":"Balencoire","NbPlace":"","price":"7000","characteristic":"Bal","image":""}
+INFO - 2025-10-30 05:19:17 --> Image uploadée: ImgEvent/1761801557_64cd1322d73694627b47.jpg
+INFO - 2025-10-30 05:19:17 --> Données à insérer: {"id_organizer":"9","title":"Lion hill & LJO","date":"2025-11-10","time":"10:30","location":"Balencoire","NbPlace":"","price":"7000","characteristic":"Bal","image":"ImgEvent\/1761801557_64cd1322d73694627b47.jpg"}
+INFO - 2025-10-30 05:19:17 --> Événement créé avec succès - ID: 11
+INFO - 2025-10-30 05:19:17 --> Données insérer: {"id_event":"11","title":"Lion hill & LJO","image":"ImgEvent\/1761801557_64cd1322d73694627b47.jpg","date":"2025-11-10","time":"10:30:00","location":"Balencoire","NbPlace":"0","price":"7000","characteristic":"Bal","id_organizer":"9"}
+INFO - 2025-10-30 05:19:37 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 05:19:37 --> Evénement trouvés: 2
+INFO - 2025-10-30 05:19:37 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 05:19:37 --> Evénement trouvés: 2
+INFO - 2025-10-30 05:22:23 --> === Début création événement ===
+INFO - 2025-10-30 05:22:23 --> userId  reçu 9
+INFO - 2025-10-30 05:22:23 --> Données POST reçues: {"userId":"9","title":"LJO - WeekEnd Masaka","date":"2025-11-09","time":"18:00","location":"Ambanja","NbPlace":"","price":"10000","characteristic":"Concert","image":""}
+INFO - 2025-10-30 05:22:23 --> Image uploadée: ImgEvent/1761801743_7918397cccae25952e0c.jpg
+INFO - 2025-10-30 05:22:23 --> Données à insérer: {"id_organizer":"9","title":"LJO - WeekEnd Masaka","date":"2025-11-09","time":"18:00","location":"Ambanja","NbPlace":"","price":"10000","characteristic":"Concert","image":"ImgEvent\/1761801743_7918397cccae25952e0c.jpg"}
+INFO - 2025-10-30 05:22:23 --> Événement créé avec succès - ID: 12
+INFO - 2025-10-30 05:22:23 --> Données insérer: {"id_event":"12","title":"LJO - WeekEnd Masaka","image":"ImgEvent\/1761801743_7918397cccae25952e0c.jpg","date":"2025-11-09","time":"18:00:00","location":"Ambanja","NbPlace":"0","price":"10000","characteristic":"Concert","id_organizer":"9"}
+INFO - 2025-10-30 05:22:30 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 05:22:31 --> Evénement trouvés: 3
+INFO - 2025-10-30 05:22:31 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 05:22:31 --> Evénement trouvés: 3
+DEBUG - 2025-10-30 06:45:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-30 06:45:22 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 06:45:22 --> Evénement trouvés: 3
+INFO - 2025-10-30 06:45:22 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 06:45:22 --> Evénement trouvés: 3
+INFO - 2025-10-30 06:46:50 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 06:46:50 --> Evénement trouvés: 3
+INFO - 2025-10-30 06:46:50 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 06:46:50 --> Evénement trouvés: 3
+CRITICAL - 2025-10-30 06:47:30 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "$image"
+[Method: GET, Route: $image]
+in SYSTEMPATH\Router\Router.php on line 741.
+ 1 SYSTEMPATH\Router\Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('$image')
+ 2 SYSTEMPATH\CodeIgniter.php(832): CodeIgniter\Router\Router->handle('$image')
+ 3 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+INFO - 2025-10-30 06:48:14 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 06:48:14 --> Evénement trouvés: 3
+INFO - 2025-10-30 06:48:14 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 06:48:14 --> Evénement trouvés: 3
+INFO - 2025-10-30 07:02:28 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 07:02:28 --> Evénement trouvés: 3
+INFO - 2025-10-30 07:02:28 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 07:02:28 --> Evénement trouvés: 3
+INFO - 2025-10-30 07:13:51 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 07:13:51 --> Evénement trouvés: 3
+INFO - 2025-10-30 07:13:52 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 07:13:52 --> Evénement trouvés: 3
+INFO - 2025-10-30 07:14:06 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 07:14:06 --> Evénement trouvés: 3
+INFO - 2025-10-30 07:14:06 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 07:14:06 --> Evénement trouvés: 3
+INFO - 2025-10-30 07:30:50 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 07:30:50 --> Evénement trouvés: 3
+INFO - 2025-10-30 07:30:50 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 07:30:50 --> Evénement trouvés: 3
+INFO - 2025-10-30 07:51:16 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 07:51:16 --> Evénement trouvés: 3
+INFO - 2025-10-30 07:51:16 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 07:51:16 --> Evénement trouvés: 3
+DEBUG - 2025-10-30 09:01:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-30 09:01:43 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 09:01:43 --> Evénement trouvés: 3
+INFO - 2025-10-30 09:01:43 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 09:01:43 --> Evénement trouvés: 3
+DEBUG - 2025-10-30 09:07:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-30 09:32:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-30 09:32:43 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 09:32:43 --> Evénement trouvés: 3
+INFO - 2025-10-30 09:32:43 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 09:32:43 --> Evénement trouvés: 3
+DEBUG - 2025-10-30 10:31:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-30 10:32:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-30 10:32:45 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 10:32:45 --> Evénement trouvés: 3
+INFO - 2025-10-30 10:32:45 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 10:32:45 --> Evénement trouvés: 3
+INFO - 2025-10-30 11:21:22 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 11:21:22 --> Evénement trouvés: 3
+INFO - 2025-10-30 11:21:22 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 11:21:22 --> Evénement trouvés: 3

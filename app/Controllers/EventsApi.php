@@ -8,122 +8,190 @@ class EventsApi extends BaseController
 
     
    // Méthode pour créer un nouvel événement
-public function createEvent()
+       public function createEvent()
+       {
+           // Log pour débogage
+           log_message('info', '=== Début création événement ===');
+           
+           // Récupérer le header Authorization
+           $userId = $this->request->getPost('userId');
+           
+           if (!$userId) {
+               log_message('error', 'userId manquant');
+               return $this->failUnauthorized('Token d\'authentification manquant');
+           }
+   
+           log_message('info', 'userId  reçu ' . $userId );
+   
+
+           // Récupère tous les champs textes depuis POST
+           $input = $this->request->getPost();
+           log_message('info', 'Données POST reçues: ' . json_encode($input));
+   
+           // Gestion de l'image uploadée
+           $file = $this->request->getFile('image');
+           $imgPath = null;
+   
+           $pathRoot = ROOTPATH . 'public/ImgEvent/';
+   
+           // Création du dossier s'il n'existe pas
+           if (!is_dir($pathRoot)) {
+               mkdir($pathRoot, 0777, true);
+           }
+   
+           // Vérification et upload du fichier
+           if ($file && $file->isValid() && !$file->hasMoved()) {
+               // Valider le type d'image
+               if (!in_array($file->getMimeType(), ['image/jpeg', 'image/png', 'image/jpg', 'image/gif', 'image/webp'])) {
+                   return $this->fail('Type de fichier non autorisé. Utilisez JPG, PNG, GIF ou WEBP.');
+               }
+   
+               // Valider la taille (max 5MB)
+               if ($file->getSize() > 5 * 1024 * 1024) {
+                   return $this->fail('L\'image est trop volumineuse. Maximum 5MB.');
+               }
+   
+               $newName = $file->getRandomName();
+               $file->move($pathRoot, $newName);
+               $imgPath = 'ImgEvent/' . $newName;
+               log_message('info', 'Image uploadée: ' . $imgPath);
+           }
+   
+           // Préparation des données pour insertion
+           // Mapper les noms de champs React vers la base de données
+           $data = [
+               'id_organizer' => $userId,
+               'title'        => $input['title'] ?? null,
+               'date'         => $input['date'] ?? null,
+               'time'        => $input['time'] ?? null,
+               'location'         => $input['location'] ?? null,
+               'NbPlace' => $input['NbPlace'] ?? null, // Adaptez selon votre DB
+               'price'         => $input['price'] ?? null,
+               'characteristic'  => $input['characteristic'] ?? null, // Adaptez selon votre DB
+               'image'     => $imgPath,
+           ];
+   
+           log_message('info', 'Données à insérer: ' . json_encode($data));
+   
+           $eventModel = new EventModel();
+   
+        if((empty($data['title'] || $data['date'] || $data['location']))){
+            \log_message('error',"champ manquant requises");
+            return $this->fail('Veuiller remplir toutes les champs obligatoires(Titre, Lieu, Date)');
+        }
+        try{
+            // Insertion en base de données
+            $insertId = $eventModel->insert($data);
+
+            if ($insertId) {
+                log_message('info', 'Événement créé avec succès - ID: ' . $insertId);
+                
+                //Recuperation de l'event créer
+                $createdEvent= $eventModel->find($insertId);
+                \log_message('info',"Données insérer: " . json_encode($createdEvent));
+                return $this->respondCreated([
+                    'status'  => 'success',
+                    'message' => 'Événement créé avec succès!',
+                    'data'    => [
+                        'id_event' => $insertId,
+                        'event'    => $createdEvent
+                    ]
+                ]);
+
+            } else {
+                log_message('error', 'Erreur insertion: ');           
+                \log_message('error',"Erreurs" . json_encode($eventModel->errors()));   
+                
+                return $this->fail("Erreur lors de la création de l' événement",500);                
+            }
+        } catch(Exception $e){
+            \log_message('error','Exception: ' . $e->getMessage());
+            \log_message('error','Trace' . $e->getTraceAsString());
+            return $this-> fail('Erreur serveur: ' . $e->getMessage(),500);        }
+    }
+   
+
+
+
+public function update($eventId = null)
 {
-    $organizerId = session()->get('userId');
+    // 1. VÉRIFICATION DE SÉCURITÉ ET D'AUTHENTIFICATION
+    $organizerId = $this->request->getPost('userId');
+    $userType = $this->request->getPost('userType');
 
-    // Vérifie si l’utilisateur est bien connecté
-    if (!$organizerId) {
-        return $this->failUnauthorized('Veuillez vous connecter.');
+    if (!$organizerId || $userType !== 'organizer') {
+        return $this->failUnauthorized('Accès refusé. Vous devez être connecté comme organisateur.');
     }
-
-    // Récupère tous les champs textes
-    $input = $this->request->getPost();
-
-    // Gestion de l’image uploadée
-    $file = $this->request->getFile('image');
-    $imgPath = null;
-
-    $pathRoot = ROOTPATH . 'public/ImgEvent/';
-
-    // Création du dossier s’il n’existe pas
-    if (!is_dir($pathRoot)) {
-        mkdir($pathRoot, 0777, true);
-    }
-
-    // Vérification du fichier
-    if ($file && $file->isValid() && !$file->hasMoved()) {
-        $newName = $file->getRandomName();
-        $file->move($pathRoot, $newName);
-        $imgPath = 'ImgEvent/' . $newName; 
-    }
-
-    // Préparation des données pour insertion
-    $data = array_merge($input, [
-        'organizer_id' => $organizerId,
-        'img_path'     => $imgPath,
-    ]);
 
     $eventModel = new EventModel();
-    \var_dump($data);die;
 
-    if ($eventModel->insert($data)) {
-        return $this->respondCreated([
-            'message' => 'Événement créé avec succès!',
-            'data'    => $data
-        ]);
-    } else {
-        return $this->failValidationErrors($eventModel->errors());
+    // 2. VÉRIFICATION DE L'ÉVÉNEMENT EXISTANT
+    $event = $eventModel->find($eventId);
+
+    if (!$event) {
+        return $this->failNotFound('Événement non trouvé.');
     }
+
+    // Vérifie si l’organisateur connecté est bien celui du créateur
+    if ((int)$event['id_organizer'] !== (int)$organizerId) {
+        return $this->failForbidden('Vous n\'êtes pas autorisé à modifier cet événement.');
+    }
+
+    // 3. RÉCUPÉRATION DES DONNÉES
+    $data = $this->request->getPost(); // on utilise getPost() pour gérer à la fois texte + fichier (multipart)
+
+    // 4. GESTION DU FICHIER IMAGE (si envoyé)
+    $file = $this->request->getFile('image');
+
+    if ($file && $file->isValid() && !$file->hasMoved()) {
+        // Dossier de destination
+        $uploadPath = ROOTPATH . 'public/uploads/events/';
+
+        // Crée le dossier s’il n’existe pas
+        if (!is_dir($uploadPath)) {
+            mkdir($uploadPath, 0777, true);
+        }
+
+        // Nom aléatoire + déplacement
+        $newName = $file->getRandomName();
+        $file->move($uploadPath, $newName);
+
+        // Supprime l’ancienne image si elle existe
+        if (!empty($event['image'])) {
+            $oldPath = str_replace(base_url(), ROOTPATH . 'public/', $event['image']);
+            if (file_exists($oldPath)) {
+                unlink($oldPath);
+            }
+        }
+
+        // Ajoute la nouvelle URL de l’image dans les données à mettre à jour
+        $data['image'] = base_url('uploads/events/' . $newName);
+    }
+
+    // 5. MISE À JOUR DES DONNÉES
+    if ($eventModel->update($eventId, $data)) {
+        return $this->respondUpdated([
+            'message' => 'Événement mis à jour avec succès.',
+            'event'   => $eventModel->find($eventId)
+        ]);
+    }
+
+    // 6. ERREUR DE VALIDATION
+    return $this->failValidationErrors($eventModel->errors());
 }
 
 
 
-    // Méthode pour afficher TOUS les événements de l'organisateur
-    public function showMyEvents()
-    {
-        // 1. Vérifiez si l'utilisateur est connecté et récupérez son ID (depuis la session)
-        $organizerId = session()->get('userId'); 
 
-        if (!$organizerId || session()->get('userType') !== 'organizer') {
-            return $this->failUnauthorized('Accès refusé.');
-        }
-
-        // 2. Utilisez la relation définie dans OrganizerModel pour trouver les événements
-        $organizerModel = new \App\Models\OrganizerModel();
-        $events = $organizerModel->getEvents($organizerId);
-        return $this->respond($events);
-
-    }
-
-
-    public function update($eventId = null)
-    {
-        // 1. VÉRIFICATION DE SÉCURITÉ ET D'AUTHENTIFICATION
-        $organizerId = session()->get('userId');
-        
-        if (!$organizerId || session()->get('userType') !== 'organizer') {
-            return $this->failUnauthorized('Accès refusé. Vous devez être connecté comme organisateur.');
-        }
-
-        $eventModel = new EventModel();
-        $data = $this->request->getJSON(true); // Récupère les données JSON envoyées
-
-        // 2. VÉRIFICATION DE LA PROPRIÉTÉ
-        $event = $eventModel->find($eventId);
-        
-        if (!$event) {
-            return $this->failNotFound('Événement non trouvé.');
-        }
-        
-        // Assurez-vous que l'organisateur connecté est bien celui qui a créé l'événement
-        if ((int)$event['organizer_id'] !== (int)$organizerId) {
-            return $this->failForbidden('Vous n\'êtes pas autorisé à modifier cet événement.');
-        }
-
-        // 3. PRÉPARATION ET MISE À JOUR DES DONNÉES
-        
-        // Si la mise à jour contient des données d'image, le traitement du fichier se fera ici.
-        // Pour l'exemple, nous nous concentrons sur les champs texte :
-        
-        // La fonction update() de CodeIgniter requiert l'ID comme premier paramètre
-        if ($eventModel->update($eventId, $data)) {
-            
-            // Si la mise à jour réussit, renvoyer une réponse de succès
-            return $this->respondUpdated(['message' => 'Événement mis à jour avec succès.']);
-        } 
-        
-        // Si la validation échoue
-        return $this->failValidationErrors($eventModel->errors());
-    }
 
 
     public function delete($eventId = null)
     {
         // 1. VÉRIFICATION DE SÉCURITÉ ET D'AUTHENTIFICATION
-        $organizerId = session()->get('userId');
+        $organizerId = $this->request->getPost('userId');
+        $userType = $this->request->getPost('userType');
         
-        if (!$organizerId || session()->get('userType') !== 'organizer') {
+        if (!$organizerId || $userType !== 'organizer') {
             return $this->failUnauthorized('Accès refusé. Vous devez être connecté comme organisateur.');
         }
 
@@ -136,7 +204,7 @@ public function createEvent()
             return $this->failNotFound('Événement non trouvé.');
         }
         
-        // Assurez-vous que l'organisateur connecté est bien celui qui a créé l'événement
+        // s'assurer que l'organisateur connecté est bien celui qui a créé l'événement
         if ((int)$event['organizer_id'] !== (int)$organizerId) {
             return $this->failForbidden('Vous n\'êtes pas autorisé à supprimer cet événement.');
         }
@@ -154,16 +222,87 @@ public function createEvent()
 
 
 
-//     $routes->group('api', ['namespace' => 'App\Controllers'], static function ($routes) {
-//       // Route pour la création : POST /api/events
-//       $routes->post('events', 'EventController::create'); 
-      
-//       // Route pour la modification : PUT /api/events/12
-//       $routes->put('events/(:num)', 'EventController::update/$1'); 
-      
-//       // Route pour la suppression : DELETE /api/events/12
-//       $routes->delete('events/(:num)', 'EventController::delete/$1'); 
-//       // (:num) capture l'ID numérique et le passe à la fonction delete($eventId)
-//   });
+
+    
+
+    //Créer une fonction qui importe tous les evénements dans la bd 
+    public function getAllEvents(){
+        \log_message('info', '==== Récuperation de tous les evénements====');
+        
+        $eventModel = new EventModel();
+
+        try{
+            //Récuperer tous les evènements
+            $events = $eventModel->findAll();
+
+            \log_message('info', "Nombre d'envents trouvés: " . count($eventss));
+
+            return $this->respond([
+                'status' => 'success',
+                'message' => 'Evènements récupérer avec succés',
+                'data' => $events,
+                'count' => count($events)
+            ]);
+        } catch(Exception $e){
+            \log_message('error', "Erreur: " . $e->getMessage());
+            return $this->fail("Erreur lors de récupération de l' evènement",500);
+        }
+    }
+
+    //Récupérer un event par son ID 
+    public function getEventById($id){
+        \log_message('info', "==== Récuperation d'un evénement par son id ====");
+        
+        $eventModel = new EventModel();
+
+        try{
+            //Récuperer tous les evènements
+            $events = $eventModel->find($id);
+
+            if(!$events){
+                return $this->failNotFound('Evènement non trouvé');
+            }
+            return $this->respond([
+                'status' => 'success',
+                'message' => 'Evènements récupérer avec succés',
+                'data' => $events,
+            ]);
+        } catch(Exception $e){
+            \log_message('error', "Erreur: " . $e->getMessage());
+            return $this->fail("Erreur lors de récupération de l' evènement",500);
+        }
+    }
+
+        //Récupérer un event propre a un organisateur
+        public function getEventByOrganizer(){
+            $userId = $this->request->getGet('userId');
+
+            if(!$userId){
+                return $this->fail('userId manquant',400);
+            }
+
+            \log_message('info', "==== Récuperation d'un evénement par son id ====");
+            
+            $eventModel = new EventModel();
+    
+            try{
+                $events = $eventModel->where('id_organizer',$userId)->findAll();
+    
+                \log_message('info','Evénement trouvés: ' .count($events) );
+                if(!$events){
+                    return $this->failNotFound('Aucun evènement trouvé');
+                }
+                return $this->respond([
+                    'status' => 'success',
+                    'message' => 'Evènements récupérer avec succés',
+                    'data' => $events,
+                    'count' => count($events)
+
+                ]);
+            } catch(Exception $e){
+                \log_message('error', "Erreur: " . $e->getMessage());
+                return $this->fail("Erreur lors de récupération de l' evènement",500);
+            }
+        }
 
    }

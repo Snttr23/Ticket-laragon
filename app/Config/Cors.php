@@ -70,7 +70,7 @@ class Cors extends BaseConfig
          *
          * @see https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Access-Control-Allow-Headers
          */
-        'allowedHeaders' => ['Content-Type', 'Authorization'],
+        'allowedHeaders' => ['Content-Type', 'Authorization','X-Requested-with'],
 
         /**
          * Set headers to expose.
@@ -81,7 +81,7 @@ class Cors extends BaseConfig
          *
          * @see https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Access-Control-Expose-Headers
          */
-        'exposedHeaders' => [],
+        'exposedHeaders' => ['Content-Type', 'Authorization'],
 
         /**
          * Set methods to allow.

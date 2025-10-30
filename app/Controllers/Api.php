@@ -181,55 +181,47 @@ use CodeIgniter\API\ResponseTrait;
    }  
 
 
+    /**
+     * Mettre à jour le profil de l'utilisateur connecté
+     */
+    public function updateProfile()
+    {
+       $userId = $this->request->getPost('userId');
+       
+        if (!$userId) {
+            return $this->failUnauthorized('Vous devez être connecté.');
+        }
 
+        $data = $this->request->getJSON(true);
 
-      // Méthode pour créer un nouvel événement
-public function createEvent()
-{
-    $organizerId = session()->get('userId');
+        $userModel = new UserModel();
 
-    // Vérifie si l’utilisateur est bien connecté
-    if (!$organizerId) {
-        return $this->failUnauthorized('Veuillez vous connecter.');
+        // Vérifier si l’utilisateur existe
+        $user = $userModel->find($userId);
+        if (!$user) {
+            return $this->failNotFound('Utilisateur introuvable.');
+        }
+
+        // Champs autorisés à être modifiés
+        $updateData = [
+            'nom' => $data['nom'] ?? $user['nom'],
+            'prenom' => $data['prenom'] ?? $user['prenom'],
+            'telephone' => $data['telephone'] ?? $user['telephone'],
+            'email' => $data['email'] ?? $user['email'],
+            'pays' => $data['pays'] ?? $user['pays'],
+            'ville' => $data['ville'] ?? $user['ville'],
+            'code_postal' => $data['codePostal'] ?? $user['code_postal'],
+            'domicile' => $data['domicile'] ?? $user['domicile'],
+        ];
+
+        if ($userModel->update($userId, $updateData)) {
+            return $this->respondUpdated([
+                'message' => 'Profil mis à jour avec succès.',
+                'user' => $userModel->find($userId)
+            ]);
+        }
+
+        return $this->failValidationErrors($userModel->errors());
     }
 
-    // Récupère tous les champs textes
-    $input = $this->request->getPost();
-
-    // Gestion de l’image uploadée
-    $file = $this->request->getFile('image');
-    $imgPath = null;
-
-    $pathRoot = ROOTPATH . 'public/ImgEvent/';
-
-    // Création du dossier s’il n’existe pas
-    if (!is_dir($pathRoot)) {
-        mkdir($pathRoot, 0777, true);
-    }
-
-    // Vérification du fichier
-    if ($file && $file->isValid() && !$file->hasMoved()) {
-        $newName = $file->getRandomName();
-        $file->move($pathRoot, $newName);
-        $imgPath = 'ImgEvent/' . $newName; // ✅ inutile de mettre "public/"
-    }
-
-    // Préparation des données pour insertion
-    $data = array_merge($input, [
-        'organizer_id' => $organizerId,
-        'img_path'     => $imgPath,
-    ]);
-
-    $eventModel = new EventModel();
-    \var_dump($data);die;
-
-    if ($eventModel->insert($data)) {
-        return $this->respondCreated([
-            'message' => 'Événement créé avec succès!',
-            'data'    => $data
-        ]);
-    } else {
-        return $this->failValidationErrors($eventModel->errors());
-    }
-}
  } 
