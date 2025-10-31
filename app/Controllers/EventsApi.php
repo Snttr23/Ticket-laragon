@@ -113,72 +113,97 @@ class EventsApi extends BaseController
 
 
 
-public function update($eventId = null)
-{
-    // 1. VÉRIFICATION DE SÉCURITÉ ET D'AUTHENTIFICATION
-    $organizerId = $this->request->getPost('userId');
-    $userType = $this->request->getPost('userType');
-
-    if (!$organizerId || $userType !== 'organizer') {
-        return $this->failUnauthorized('Accès refusé. Vous devez être connecté comme organisateur.');
-    }
-
-    $eventModel = new EventModel();
-
-    // 2. VÉRIFICATION DE L'ÉVÉNEMENT EXISTANT
-    $event = $eventModel->find($eventId);
-
-    if (!$event) {
-        return $this->failNotFound('Événement non trouvé.');
-    }
-
-    // Vérifie si l’organisateur connecté est bien celui du créateur
-    if ((int)$event['id_organizer'] !== (int)$organizerId) {
-        return $this->failForbidden('Vous n\'êtes pas autorisé à modifier cet événement.');
-    }
-
-    // 3. RÉCUPÉRATION DES DONNÉES
-    $data = $this->request->getPost(); // on utilise getPost() pour gérer à la fois texte + fichier (multipart)
-
-    // 4. GESTION DU FICHIER IMAGE (si envoyé)
-    $file = $this->request->getFile('image');
-
-    if ($file && $file->isValid() && !$file->hasMoved()) {
-        // Dossier de destination
-        $uploadPath = ROOTPATH . 'public/uploads/events/';
-
-        // Crée le dossier s’il n’existe pas
-        if (!is_dir($uploadPath)) {
-            mkdir($uploadPath, 0777, true);
+    public function update($eventId = null)
+    {
+        // 1. VÉRIFICATION DE SÉCURITÉ ET D'AUTHENTIFICATION
+        $organizerId = $this->request->getPost('userId');
+        $userType = $this->request->getPost('userType');
+    
+        if (!$organizerId || $userType !== 'organizer') {
+            return $this->failUnauthorized('Accès refusé. Vous devez être connecté comme organisateur.');
         }
-
-        // Nom aléatoire + déplacement
-        $newName = $file->getRandomName();
-        $file->move($uploadPath, $newName);
-
-        // Supprime l’ancienne image si elle existe
-        if (!empty($event['image'])) {
-            $oldPath = str_replace(base_url(), ROOTPATH . 'public/', $event['image']);
-            if (file_exists($oldPath)) {
-                unlink($oldPath);
+    
+        $eventModel = new EventModel();
+    
+        // 2. VÉRIFICATION DE L'ÉVÉNEMENT EXISTANT
+        $event = $eventModel->find($eventId);
+    
+        if (!$event) {
+            return $this->failNotFound('Événement non trouvé.');
+        }
+    
+        // Vérifie si l'organisateur connecté est bien celui du créateur
+        if ((int)$event['id_organizer'] !== (int)$organizerId) {
+            return $this->failForbidden('Vous n\'êtes pas autorisé à modifier cet événement.');
+        }
+    
+        // 3. RÉCUPÉRATION DES DONNÉES
+        $data = [
+            'title' => $this->request->getPost('title'),
+            'date' => $this->request->getPost('date'),
+            'time' => $this->request->getPost('time'),
+            'location' => $this->request->getPost('location'),
+            'price' => $this->request->getPost('price'),
+            'characteristic' => $this->request->getPost('characteristic'),
+        ];
+    
+        // 4. GESTION DU FICHIER IMAGE (si envoyé)
+        $file = $this->request->getFile('image');
+    
+        // Vérifier si un fichier a vraiment été uploadé
+        if ($file && $file->isValid() && !$file->hasMoved()) {
+            log_message('info', 'Nouveau fichier image détecté: ' . $file->getName());
+            
+            // Dossier de destination
+            $uploadPath = ROOTPATH . 'public/uploads/events/';
+    
+            // Crée le dossier s'il n'existe pas
+            if (!is_dir($uploadPath)) {
+                mkdir($uploadPath, 0777, true);
             }
+    
+            // Nom aléatoire + déplacement
+            $newName = $file->getRandomName();
+            
+            if ($file->move($uploadPath, $newName)) {
+                log_message('info', 'Fichier déplacé avec succès: ' . $newName);
+                
+                // Supprime l'ancienne image si elle existe
+                if (!empty($event['image'])) {
+                    $oldPath = ROOTPATH . 'public/' . str_replace(base_url(), '', $event['image']);
+                    if (file_exists($oldPath)) {
+                        unlink($oldPath);
+                        log_message('info', 'Ancienne image supprimée: ' . $oldPath);
+                    }
+                }
+    
+                // Ajoute la nouvelle URL de l'image dans les données à mettre à jour
+                $data['image'] = 'uploads/events/' . $newName;
+            } else {
+                log_message('error', 'Erreur lors du déplacement du fichier');
+                return $this->fail('Erreur lors de l\'upload de l\'image.');
+            }
+        } else {
+            log_message('info', 'Aucun nouveau fichier image, conservation de l\'ancienne');
+            // Pas de nouvelle image, on garde l'ancienne (ne pas modifier le champ image)
         }
-
-        // Ajoute la nouvelle URL de l’image dans les données à mettre à jour
-        $data['image'] = base_url('uploads/events/' . $newName);
+    
+        // 5. MISE À JOUR DES DONNÉES
+        if ($eventModel->update($eventId, $data)) {
+            $updatedEvent = $eventModel->find($eventId);
+            log_message('info', 'Événement mis à jour avec succès: ' . json_encode($updatedEvent));
+            
+            return $this->respond([
+                'status' => 'success',
+                'message' => 'Événement mis à jour avec succès.',
+                'data' => $updatedEvent
+            ]);
+        }
+    
+        // 6. ERREUR DE VALIDATION
+        log_message('error', 'Erreur de validation: ' . json_encode($eventModel->errors()));
+        return $this->failValidationErrors($eventModel->errors());
     }
-
-    // 5. MISE À JOUR DES DONNÉES
-    if ($eventModel->update($eventId, $data)) {
-        return $this->respondUpdated([
-            'message' => 'Événement mis à jour avec succès.',
-            'event'   => $eventModel->find($eventId)
-        ]);
-    }
-
-    // 6. ERREUR DE VALIDATION
-    return $this->failValidationErrors($eventModel->errors());
-}
 
 
 
@@ -205,7 +230,7 @@ public function update($eventId = null)
         }
         
         // s'assurer que l'organisateur connecté est bien celui qui a créé l'événement
-        if ((int)$event['organizer_id'] !== (int)$organizerId) {
+        if ((int)$event['id_organizer'] !== (int)$organizerId) {
             return $this->failForbidden('Vous n\'êtes pas autorisé à supprimer cet événement.');
         }
 
@@ -235,7 +260,7 @@ public function update($eventId = null)
             //Récuperer tous les evènements
             $events = $eventModel->findAll();
 
-            \log_message('info', "Nombre d'envents trouvés: " . count($eventss));
+            \log_message('info', "Nombre d'envents trouvés: " . count($events));
 
             return $this->respond([
                 'status' => 'success',

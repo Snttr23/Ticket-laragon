@@ -198,3 +198,1443 @@ INFO - 2025-10-30 11:21:22 --> ==== Récuperation d'un evénement par son id ===
 INFO - 2025-10-30 11:21:22 --> Evénement trouvés: 3
 INFO - 2025-10-30 11:21:22 --> ==== Récuperation d'un evénement par son id ====
 INFO - 2025-10-30 11:21:22 --> Evénement trouvés: 3
+DEBUG - 2025-10-30 11:48:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-30 12:21:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-30 12:21:19 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 12:21:19 --> Evénement trouvés: 3
+INFO - 2025-10-30 12:21:19 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 12:21:19 --> Evénement trouvés: 3
+INFO - 2025-10-30 12:28:58 --> === Début création événement ===
+INFO - 2025-10-30 12:28:58 --> userId  reçu 9
+INFO - 2025-10-30 12:28:58 --> Données POST reçues: {"userId":"9","title":"Big MJ & Arnaah","date":"2025-11-26","time":"13:00","location":"CCESCA Antanimena","NbPlace":"","price":"5000","characteristic":"Gala","image":""}
+INFO - 2025-10-30 12:28:58 --> Image uploadée: ImgEvent/1761827338_1acd518d287c6d303206.jpg
+INFO - 2025-10-30 12:28:58 --> Données à insérer: {"id_organizer":"9","title":"Big MJ & Arnaah","date":"2025-11-26","time":"13:00","location":"CCESCA Antanimena","NbPlace":"","price":"5000","characteristic":"Gala","image":"ImgEvent\/1761827338_1acd518d287c6d303206.jpg"}
+INFO - 2025-10-30 12:28:58 --> Événement créé avec succès - ID: 13
+INFO - 2025-10-30 12:28:58 --> Données insérer: {"id_event":"13","title":"Big MJ & Arnaah","image":"ImgEvent\/1761827338_1acd518d287c6d303206.jpg","date":"2025-11-26","time":"13:00:00","location":"CCESCA Antanimena","NbPlace":"0","price":"5000","characteristic":"Gala","id_organizer":"9"}
+INFO - 2025-10-30 12:29:06 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 12:29:06 --> Evénement trouvés: 4
+INFO - 2025-10-30 12:29:06 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 12:29:06 --> Evénement trouvés: 4
+DEBUG - 2025-10-30 13:10:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-30 13:10:13 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 13:10:13 --> Evénement trouvés: 4
+INFO - 2025-10-30 13:10:13 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 13:10:13 --> Evénement trouvés: 4
+INFO - 2025-10-30 13:12:30 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 13:12:30 --> Evénement trouvés: 4
+INFO - 2025-10-30 13:12:30 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 13:12:31 --> Evénement trouvés: 4
+INFO - 2025-10-30 13:12:32 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 13:12:32 --> Evénement trouvés: 4
+INFO - 2025-10-30 13:12:32 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 13:12:32 --> Evénement trouvés: 4
+DEBUG - 2025-10-30 15:26:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-30 15:26:15 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 15:26:15 --> Evénement trouvés: 4
+INFO - 2025-10-30 15:26:15 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 15:26:15 --> Evénement trouvés: 4
+DEBUG - 2025-10-30 16:30:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-30 16:30:08 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 16:30:08 --> Evénement trouvés: 4
+INFO - 2025-10-30 16:30:09 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 16:30:09 --> Evénement trouvés: 4
+INFO - 2025-10-30 16:37:54 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 16:37:54 --> Evénement trouvés: 4
+INFO - 2025-10-30 16:37:54 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 16:37:54 --> Evénement trouvés: 4
+DEBUG - 2025-10-30 16:41:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-30 16:41:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-30 16:41:25 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 16:41:25 --> Evénement trouvés: 4
+INFO - 2025-10-30 16:41:25 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 16:41:25 --> Evénement trouvés: 4
+INFO - 2025-10-30 16:52:46 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 16:52:46 --> Evénement trouvés: 4
+INFO - 2025-10-30 16:52:46 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 16:52:46 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:24:18 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:24:18 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:24:18 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:24:18 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:25:36 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:25:36 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:25:36 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:25:36 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:27:10 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:27:10 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:27:10 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:27:10 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:30:06 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:30:06 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:30:07 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:30:07 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:38:05 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:38:05 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:38:05 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:38:05 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:42:04 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:42:04 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:42:04 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:42:04 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:42:20 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:42:20 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:42:20 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:42:20 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:42:47 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:42:47 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:42:48 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:42:48 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:43:00 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:43:00 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:43:01 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:43:01 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:43:22 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:43:22 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:43:22 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:43:22 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:43:32 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:43:32 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:43:32 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:43:32 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:44:20 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:44:20 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:44:20 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:44:20 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:45:59 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:45:59 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:46:00 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:46:00 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:48:20 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:48:20 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:48:21 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:48:21 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:50:55 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:50:55 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:50:55 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:50:55 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:50:58 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:50:58 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:50:58 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:50:58 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:51:12 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:51:12 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:51:12 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:51:12 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:52:00 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:52:00 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:52:00 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:52:00 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:53:00 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:53:01 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:53:01 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:53:01 --> Evénement trouvés: 4
+CRITICAL - 2025-10-30 17:53:46 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "${event.image}"
+[Method: GET, Route: $%7Bevent.image%7D]
+in SYSTEMPATH\Router\Router.php on line 741.
+ 1 SYSTEMPATH\Router\Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('${event.image}')
+ 2 SYSTEMPATH\CodeIgniter.php(832): CodeIgniter\Router\Router->handle('${event.image}')
+ 3 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+INFO - 2025-10-30 17:57:15 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:57:15 --> Evénement trouvés: 4
+INFO - 2025-10-30 17:57:15 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 17:57:15 --> Evénement trouvés: 4
+INFO - 2025-10-30 18:51:52 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 18:51:52 --> Evénement trouvés: 4
+INFO - 2025-10-30 18:51:52 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 18:51:52 --> Evénement trouvés: 4
+INFO - 2025-10-30 18:57:35 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 18:57:35 --> Evénement trouvés: 4
+INFO - 2025-10-30 18:57:35 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 18:57:35 --> Evénement trouvés: 4
+INFO - 2025-10-30 18:57:47 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 18:57:47 --> Evénement trouvés: 4
+INFO - 2025-10-30 18:57:47 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 18:57:47 --> Evénement trouvés: 4
+INFO - 2025-10-30 18:58:06 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 18:58:06 --> Evénement trouvés: 4
+INFO - 2025-10-30 18:58:06 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 18:58:06 --> Evénement trouvés: 4
+INFO - 2025-10-30 19:12:41 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 19:12:41 --> Evénement trouvés: 4
+INFO - 2025-10-30 19:12:41 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 19:12:41 --> Evénement trouvés: 4
+INFO - 2025-10-30 19:13:11 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 19:13:11 --> Evénement trouvés: 4
+INFO - 2025-10-30 19:13:11 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 19:13:12 --> Evénement trouvés: 4
+INFO - 2025-10-30 19:16:29 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 19:16:29 --> Evénement trouvés: 4
+INFO - 2025-10-30 19:19:13 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 19:19:13 --> Evénement trouvés: 4
+INFO - 2025-10-30 19:19:14 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 19:19:14 --> Evénement trouvés: 4
+INFO - 2025-10-30 19:19:36 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 19:19:36 --> Evénement trouvés: 4
+INFO - 2025-10-30 19:23:10 --> Nouveau fichier image détecté: bigMj.jpg
+INFO - 2025-10-30 19:23:10 --> Fichier déplacé avec succès: 1761852190_c7dc672ec341b6bf1039.jpg
+INFO - 2025-10-30 19:23:10 --> Ancienne image supprimée: C:\laragon\www\public/uploads/events/1761851976_89d1403fa6052cd2ab46.jpg
+INFO - 2025-10-30 19:23:10 --> Événement mis à jour avec succès: {"id_event":"10","title":"Big MJ - After Birthday","image":"uploads\/events\/1761852190_c7dc672ec341b6bf1039.jpg","date":"2025-10-31","time":"10:00:00","location":"LaCity Ivandry","NbPlace":"0","price":"25000","characteristic":"Live","id_organizer":"9"}
+INFO - 2025-10-30 19:23:11 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 19:23:11 --> Evénement trouvés: 4
+INFO - 2025-10-30 19:23:20 --> Nouveau fichier image détecté: lion.jpg
+INFO - 2025-10-30 19:23:20 --> Fichier déplacé avec succès: 1761852200_02c5d54fe69f57eb375d.jpg
+INFO - 2025-10-30 19:23:20 --> Ancienne image supprimée: C:\laragon\www\public/ImgEvent/1761801743_7918397cccae25952e0c.jpg
+INFO - 2025-10-30 19:23:20 --> Événement mis à jour avec succès: {"id_event":"12","title":"LJO - WeekEnd Masaka","image":"uploads\/events\/1761852200_02c5d54fe69f57eb375d.jpg","date":"2025-11-19","time":"18:00:00","location":"Ambanja","NbPlace":"0","price":"10000","characteristic":"Concert","id_organizer":"9"}
+INFO - 2025-10-30 19:23:20 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 19:23:20 --> Evénement trouvés: 4
+INFO - 2025-10-30 19:23:43 --> Nouveau fichier image détecté: ljo1.jpg
+INFO - 2025-10-30 19:23:43 --> Fichier déplacé avec succès: 1761852223_13035bcad28b5d49f19b.jpg
+INFO - 2025-10-30 19:23:43 --> Ancienne image supprimée: C:\laragon\www\public/uploads/events/1761852200_02c5d54fe69f57eb375d.jpg
+INFO - 2025-10-30 19:23:43 --> Événement mis à jour avec succès: {"id_event":"12","title":"LJO - WeekEnd Masaka","image":"uploads\/events\/1761852223_13035bcad28b5d49f19b.jpg","date":"2025-11-19","time":"18:00:00","location":"Ambanja","NbPlace":"0","price":"10000","characteristic":"Concerto","id_organizer":"9"}
+INFO - 2025-10-30 19:23:44 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 19:23:44 --> Evénement trouvés: 4
+INFO - 2025-10-30 19:23:51 --> Aucun nouveau fichier image, conservation de l'ancienne
+INFO - 2025-10-30 19:23:51 --> Événement mis à jour avec succès: {"id_event":"12","title":"LJO - WeekEnd Masaka","image":"uploads\/events\/1761852223_13035bcad28b5d49f19b.jpg","date":"2025-11-19","time":"18:00:00","location":"Ambanja","NbPlace":"0","price":"10000","characteristic":"Concert","id_organizer":"9"}
+INFO - 2025-10-30 19:23:51 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 19:23:51 --> Evénement trouvés: 4
+INFO - 2025-10-30 19:24:36 --> Aucun nouveau fichier image, conservation de l'ancienne
+INFO - 2025-10-30 19:24:36 --> Événement mis à jour avec succès: {"id_event":"12","title":"LJO - WeekEnd Masaka","image":"uploads\/events\/1761852223_13035bcad28b5d49f19b.jpg","date":"2025-11-19","time":"18:00:00","location":"Ambanjao","NbPlace":"0","price":"10000","characteristic":"Concert","id_organizer":"9"}
+INFO - 2025-10-30 19:24:36 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 19:24:36 --> Evénement trouvés: 4
+INFO - 2025-10-30 19:24:43 --> Aucun nouveau fichier image, conservation de l'ancienne
+INFO - 2025-10-30 19:24:43 --> Événement mis à jour avec succès: {"id_event":"12","title":"LJO - WeekEnd Masaka","image":"uploads\/events\/1761852223_13035bcad28b5d49f19b.jpg","date":"2025-11-19","time":"18:00:00","location":"Ambanja","NbPlace":"0","price":"10000","characteristic":"Concert","id_organizer":"9"}
+INFO - 2025-10-30 19:24:43 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 19:24:43 --> Evénement trouvés: 4
+INFO - 2025-10-30 19:41:13 --> Image supprimée: C:\laragon\www\public/uploads/events/1761852190_c7dc672ec341b6bf1039.jpg
+INFO - 2025-10-30 19:41:14 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 19:41:14 --> Evénement trouvés: 3
+INFO - 2025-10-30 19:41:47 --> Aucun nouveau fichier image, conservation de l'ancienne
+INFO - 2025-10-30 19:41:47 --> Événement mis à jour avec succès: {"id_event":"12","title":"LJO - WeekEnd Masaka","image":"uploads\/events\/1761852223_13035bcad28b5d49f19b.jpg","date":"2025-11-19","time":"18:00:00","location":"Ambanja","NbPlace":"0","price":"10000","characteristic":"Live","id_organizer":"9"}
+INFO - 2025-10-30 19:41:47 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 19:41:47 --> Evénement trouvés: 3
+INFO - 2025-10-30 19:42:00 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 19:42:01 --> Evénement trouvés: 3
+INFO - 2025-10-30 19:42:01 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 19:42:01 --> Evénement trouvés: 3
+INFO - 2025-10-30 19:42:29 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 19:42:29 --> Evénement trouvés: 3
+INFO - 2025-10-30 19:42:29 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 19:42:29 --> Evénement trouvés: 3
+INFO - 2025-10-30 19:51:54 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 19:51:54 --> Evénement trouvés: 3
+INFO - 2025-10-30 19:51:54 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 19:51:54 --> Evénement trouvés: 3
+INFO - 2025-10-30 19:52:24 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 19:52:24 --> Evénement trouvés: 3
+INFO - 2025-10-30 19:52:24 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 19:52:24 --> Evénement trouvés: 3
+CRITICAL - 2025-10-30 20:05:54 --> Error: Call to undefined method App\Controllers\Api::failNotFound()
+[Method: GET, Route: Api/getProfile]
+in APPPATH\Controllers\Api.php on line 245.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Api->getProfile()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-30 20:05:54 --> Error: Call to undefined method App\Controllers\Api::failNotFound()
+[Method: GET, Route: Api/getProfile]
+in APPPATH\Controllers\Api.php on line 245.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Api->getProfile()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+INFO - 2025-10-30 20:20:23 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 20:20:23 --> Evénement trouvés: 3
+INFO - 2025-10-30 20:20:23 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 20:20:23 --> Evénement trouvés: 3
+INFO - 2025-10-30 20:27:41 --> === GET PROFILE ===
+INFO - 2025-10-30 20:27:41 --> userId reçu: 9
+INFO - 2025-10-30 20:27:41 --> Utilisateur trouvé dans organizers
+INFO - 2025-10-30 20:27:41 --> === GET PROFILE ===
+INFO - 2025-10-30 20:27:41 --> userId reçu: 9
+INFO - 2025-10-30 20:27:41 --> Utilisateur trouvé dans organizers
+INFO - 2025-10-30 20:30:22 --> === UPDATE PROFILE ===
+INFO - 2025-10-30 20:30:22 --> Utilisateur trouvé dans organizers
+ERROR - 2025-10-30 20:30:22 --> mysqli_sql_exception: Unknown column 'telephone' in 'field list' in C:\laragon\www\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\laragon\www\system\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `organiz...', 0)
+#1 C:\laragon\www\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `organiz...')
+#2 C:\laragon\www\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `organiz...')
+#3 C:\laragon\www\system\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `organiz...', Array, false)
+#4 C:\laragon\www\system\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+#5 C:\laragon\www\system\BaseModel.php(1025): CodeIgniter\Model->doUpdate(Array, Array)
+#6 C:\laragon\www\system\Model.php(860): CodeIgniter\BaseModel->update(Array, Array)
+#7 C:\laragon\www\app\Controllers\Api.php(307): CodeIgniter\Model->update('9', Array)
+#8 C:\laragon\www\system\CodeIgniter.php(933): App\Controllers\Api->updateProfile()
+#9 C:\laragon\www\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api))
+#10 C:\laragon\www\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\laragon\www\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\laragon\www\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\laragon\www\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\laragon\www\system\rewrite.php(44): require_once('C:\\laragon\\www\\...')
+#15 {main}
+CRITICAL - 2025-10-30 20:30:22 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'telephone' in 'field list'
+[Method: POST, Route: Api/updateProfile]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `organizers` SET `nom` = :nom:, `prenom` = :prenom:, `telephone` = :telephone:, `email` = :email:, `pays` = :pays:, `ville` = :ville:, `domicile` = :domicile:
+WHERE `organizers`.`id_o` IN :organizers.id_o:', [...], false)
+ 2 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 3 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 4 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 5 APPPATH\Controllers\Api.php(307): CodeIgniter\Model->update('9', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Api->updateProfile()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-30 20:30:22 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'telephone' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `organizers` SET `nom` = \'RAVALO\', `prenom` = \'Marc\', `telephone` = \'033 34 802 12\', `email` = \'Tiko@gmail.com\', `pays` = \'Madagascar\', `ville` = \'Antananarivo\', `domicile` = \'ANOSIZATO\'
+WHERE `organizers`.`id_o` IN (\'9\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `organizers` SET `nom` = \'RAVALO\', `prenom` = \'Marc\', `telephone` = \'033 34 802 12\', `email` = \'Tiko@gmail.com\', `pays` = \'Madagascar\', `ville` = \'Antananarivo\', `domicile` = \'ANOSIZATO\'
+WHERE `organizers`.`id_o` IN (\'9\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `organizers` SET `nom` = :nom:, `prenom` = :prenom:, `telephone` = :telephone:, `email` = :email:, `pays` = :pays:, `ville` = :ville:, `domicile` = :domicile:
+WHERE `organizers`.`id_o` IN :organizers.id_o:', [...], false)
+ 4 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 5 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 6 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 7 APPPATH\Controllers\Api.php(307): CodeIgniter\Model->update('9', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Api->updateProfile()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-30 20:30:22 --> [Caused by] mysqli_sql_exception: Unknown column 'telephone' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `organizers` SET `nom` = \'RAVALO\', `prenom` = \'Marc\', `telephone` = \'033 34 802 12\', `email` = \'Tiko@gmail.com\', `pays` = \'Madagascar\', `ville` = \'Antananarivo\', `domicile` = \'ANOSIZATO\'
+WHERE `organizers`.`id_o` IN (\'9\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `organizers` SET `nom` = \'RAVALO\', `prenom` = \'Marc\', `telephone` = \'033 34 802 12\', `email` = \'Tiko@gmail.com\', `pays` = \'Madagascar\', `ville` = \'Antananarivo\', `domicile` = \'ANOSIZATO\'
+WHERE `organizers`.`id_o` IN (\'9\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `organizers` SET `nom` = \'RAVALO\', `prenom` = \'Marc\', `telephone` = \'033 34 802 12\', `email` = \'Tiko@gmail.com\', `pays` = \'Madagascar\', `ville` = \'Antananarivo\', `domicile` = \'ANOSIZATO\'
+WHERE `organizers`.`id_o` IN (\'9\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `organizers` SET `nom` = :nom:, `prenom` = :prenom:, `telephone` = :telephone:, `email` = :email:, `pays` = :pays:, `ville` = :ville:, `domicile` = :domicile:
+WHERE `organizers`.`id_o` IN :organizers.id_o:', [...], false)
+ 5 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\Api.php(307): CodeIgniter\Model->update('9', [...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Api->updateProfile()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+INFO - 2025-10-30 20:31:52 --> === UPDATE PROFILE ===
+INFO - 2025-10-30 20:31:52 --> Utilisateur trouvé dans organizers
+ERROR - 2025-10-30 20:31:52 --> mysqli_sql_exception: Unknown column 'telephone' in 'field list' in C:\laragon\www\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\laragon\www\system\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `organiz...', 0)
+#1 C:\laragon\www\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `organiz...')
+#2 C:\laragon\www\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `organiz...')
+#3 C:\laragon\www\system\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `organiz...', Array, false)
+#4 C:\laragon\www\system\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+#5 C:\laragon\www\system\BaseModel.php(1025): CodeIgniter\Model->doUpdate(Array, Array)
+#6 C:\laragon\www\system\Model.php(860): CodeIgniter\BaseModel->update(Array, Array)
+#7 C:\laragon\www\app\Controllers\Api.php(307): CodeIgniter\Model->update('9', Array)
+#8 C:\laragon\www\system\CodeIgniter.php(933): App\Controllers\Api->updateProfile()
+#9 C:\laragon\www\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api))
+#10 C:\laragon\www\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\laragon\www\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\laragon\www\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\laragon\www\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\laragon\www\system\rewrite.php(44): require_once('C:\\laragon\\www\\...')
+#15 {main}
+CRITICAL - 2025-10-30 20:31:52 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'telephone' in 'field list'
+[Method: POST, Route: Api/updateProfile]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `organizers` SET `nom` = :nom:, `prenom` = :prenom:, `telephone` = :telephone:, `email` = :email:, `pays` = :pays:, `ville` = :ville:, `domicile` = :domicile:
+WHERE `organizers`.`id_o` IN :organizers.id_o:', [...], false)
+ 2 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 3 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 4 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 5 APPPATH\Controllers\Api.php(307): CodeIgniter\Model->update('9', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Api->updateProfile()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-30 20:31:52 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'telephone' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `organizers` SET `nom` = \'RAVALO\', `prenom` = \'Marc\', `telephone` = \'033 34 802 12\', `email` = \'Tiko@gmail.com\', `pays` = \'Madagascar\', `ville` = \'Antananarivo\', `domicile` = \'ANOSIZATO\'
+WHERE `organizers`.`id_o` IN (\'9\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `organizers` SET `nom` = \'RAVALO\', `prenom` = \'Marc\', `telephone` = \'033 34 802 12\', `email` = \'Tiko@gmail.com\', `pays` = \'Madagascar\', `ville` = \'Antananarivo\', `domicile` = \'ANOSIZATO\'
+WHERE `organizers`.`id_o` IN (\'9\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `organizers` SET `nom` = :nom:, `prenom` = :prenom:, `telephone` = :telephone:, `email` = :email:, `pays` = :pays:, `ville` = :ville:, `domicile` = :domicile:
+WHERE `organizers`.`id_o` IN :organizers.id_o:', [...], false)
+ 4 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 5 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 6 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 7 APPPATH\Controllers\Api.php(307): CodeIgniter\Model->update('9', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Api->updateProfile()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-30 20:31:52 --> [Caused by] mysqli_sql_exception: Unknown column 'telephone' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `organizers` SET `nom` = \'RAVALO\', `prenom` = \'Marc\', `telephone` = \'033 34 802 12\', `email` = \'Tiko@gmail.com\', `pays` = \'Madagascar\', `ville` = \'Antananarivo\', `domicile` = \'ANOSIZATO\'
+WHERE `organizers`.`id_o` IN (\'9\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `organizers` SET `nom` = \'RAVALO\', `prenom` = \'Marc\', `telephone` = \'033 34 802 12\', `email` = \'Tiko@gmail.com\', `pays` = \'Madagascar\', `ville` = \'Antananarivo\', `domicile` = \'ANOSIZATO\'
+WHERE `organizers`.`id_o` IN (\'9\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `organizers` SET `nom` = \'RAVALO\', `prenom` = \'Marc\', `telephone` = \'033 34 802 12\', `email` = \'Tiko@gmail.com\', `pays` = \'Madagascar\', `ville` = \'Antananarivo\', `domicile` = \'ANOSIZATO\'
+WHERE `organizers`.`id_o` IN (\'9\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `organizers` SET `nom` = :nom:, `prenom` = :prenom:, `telephone` = :telephone:, `email` = :email:, `pays` = :pays:, `ville` = :ville:, `domicile` = :domicile:
+WHERE `organizers`.`id_o` IN :organizers.id_o:', [...], false)
+ 5 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\Api.php(307): CodeIgniter\Model->update('9', [...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Api->updateProfile()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+INFO - 2025-10-30 20:32:41 --> === UPDATE PROFILE ===
+INFO - 2025-10-30 20:32:41 --> Utilisateur trouvé dans organizers
+ERROR - 2025-10-30 20:32:41 --> mysqli_sql_exception: Unknown column 'telephone' in 'field list' in C:\laragon\www\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\laragon\www\system\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `organiz...', 0)
+#1 C:\laragon\www\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `organiz...')
+#2 C:\laragon\www\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `organiz...')
+#3 C:\laragon\www\system\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `organiz...', Array, false)
+#4 C:\laragon\www\system\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+#5 C:\laragon\www\system\BaseModel.php(1025): CodeIgniter\Model->doUpdate(Array, Array)
+#6 C:\laragon\www\system\Model.php(860): CodeIgniter\BaseModel->update(Array, Array)
+#7 C:\laragon\www\app\Controllers\Api.php(307): CodeIgniter\Model->update('9', Array)
+#8 C:\laragon\www\system\CodeIgniter.php(933): App\Controllers\Api->updateProfile()
+#9 C:\laragon\www\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api))
+#10 C:\laragon\www\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\laragon\www\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\laragon\www\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\laragon\www\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\laragon\www\system\rewrite.php(44): require_once('C:\\laragon\\www\\...')
+#15 {main}
+CRITICAL - 2025-10-30 20:32:41 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'telephone' in 'field list'
+[Method: POST, Route: Api/updateProfile]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `organizers` SET `nom` = :nom:, `prenom` = :prenom:, `telephone` = :telephone:, `email` = :email:, `pays` = :pays:, `ville` = :ville:, `domicile` = :domicile:
+WHERE `organizers`.`id_o` IN :organizers.id_o:', [...], false)
+ 2 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 3 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 4 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 5 APPPATH\Controllers\Api.php(307): CodeIgniter\Model->update('9', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Api->updateProfile()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-30 20:32:41 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'telephone' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `organizers` SET `nom` = \'RAVALO\', `prenom` = \'Marc\', `telephone` = \'033 34 802 12\', `email` = \'Tiko@gmail.com\', `pays` = \'Madagascar\', `ville` = \'Antananarivo\', `domicile` = \'ANOSIZATO\'
+WHERE `organizers`.`id_o` IN (\'9\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `organizers` SET `nom` = \'RAVALO\', `prenom` = \'Marc\', `telephone` = \'033 34 802 12\', `email` = \'Tiko@gmail.com\', `pays` = \'Madagascar\', `ville` = \'Antananarivo\', `domicile` = \'ANOSIZATO\'
+WHERE `organizers`.`id_o` IN (\'9\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `organizers` SET `nom` = :nom:, `prenom` = :prenom:, `telephone` = :telephone:, `email` = :email:, `pays` = :pays:, `ville` = :ville:, `domicile` = :domicile:
+WHERE `organizers`.`id_o` IN :organizers.id_o:', [...], false)
+ 4 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 5 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 6 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 7 APPPATH\Controllers\Api.php(307): CodeIgniter\Model->update('9', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Api->updateProfile()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-30 20:32:41 --> [Caused by] mysqli_sql_exception: Unknown column 'telephone' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `organizers` SET `nom` = \'RAVALO\', `prenom` = \'Marc\', `telephone` = \'033 34 802 12\', `email` = \'Tiko@gmail.com\', `pays` = \'Madagascar\', `ville` = \'Antananarivo\', `domicile` = \'ANOSIZATO\'
+WHERE `organizers`.`id_o` IN (\'9\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `organizers` SET `nom` = \'RAVALO\', `prenom` = \'Marc\', `telephone` = \'033 34 802 12\', `email` = \'Tiko@gmail.com\', `pays` = \'Madagascar\', `ville` = \'Antananarivo\', `domicile` = \'ANOSIZATO\'
+WHERE `organizers`.`id_o` IN (\'9\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `organizers` SET `nom` = \'RAVALO\', `prenom` = \'Marc\', `telephone` = \'033 34 802 12\', `email` = \'Tiko@gmail.com\', `pays` = \'Madagascar\', `ville` = \'Antananarivo\', `domicile` = \'ANOSIZATO\'
+WHERE `organizers`.`id_o` IN (\'9\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `organizers` SET `nom` = :nom:, `prenom` = :prenom:, `telephone` = :telephone:, `email` = :email:, `pays` = :pays:, `ville` = :ville:, `domicile` = :domicile:
+WHERE `organizers`.`id_o` IN :organizers.id_o:', [...], false)
+ 5 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(1025): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(860): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\Api.php(307): CodeIgniter\Model->update('9', [...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Api->updateProfile()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+INFO - 2025-10-30 20:38:12 --> === UPDATE PROFILE ===
+INFO - 2025-10-30 20:38:12 --> Utilisateur trouvé dans organizers
+INFO - 2025-10-30 20:38:12 --> Profil mis à jour avec succès
+INFO - 2025-10-30 20:38:12 --> === GET PROFILE ===
+INFO - 2025-10-30 20:38:12 --> userId reçu: 9
+INFO - 2025-10-30 20:38:12 --> Utilisateur trouvé dans organizers
+DEBUG - 2025-10-30 20:38:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-30 20:43:59 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 20:43:59 --> Evénement trouvés: 0
+INFO - 2025-10-30 20:49:07 --> ==== Récuperation de tous les evénements====
+CRITICAL - 2025-10-30 20:49:07 --> ErrorException: Undefined variable $eventss
+[Method: GET, Route: EventsApi/getAllEvents]
+in APPPATH\Controllers\EventsApi.php on line 263.
+ 1 APPPATH\Controllers\EventsApi.php(263): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $eventss', 'C:\\laragon\\www\\app\\Controllers\\EventsApi.php', 263)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EventsApi->getAllEvents()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EventsApi))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+INFO - 2025-10-30 20:49:51 --> ==== Récuperation de tous les evénements====
+INFO - 2025-10-30 20:49:51 --> Nombre d'envents trouvés: 3
+INFO - 2025-10-30 20:49:57 --> ==== Récuperation de tous les evénements====
+INFO - 2025-10-30 20:49:57 --> Nombre d'envents trouvés: 3
+INFO - 2025-10-30 20:49:57 --> ==== Récuperation de tous les evénements====
+INFO - 2025-10-30 20:49:57 --> Nombre d'envents trouvés: 3
+INFO - 2025-10-30 20:51:20 --> ==== Récuperation de tous les evénements====
+INFO - 2025-10-30 20:51:20 --> Nombre d'envents trouvés: 3
+INFO - 2025-10-30 20:51:20 --> ==== Récuperation de tous les evénements====
+INFO - 2025-10-30 20:51:20 --> Nombre d'envents trouvés: 3
+INFO - 2025-10-30 20:53:59 --> ==== Récuperation de tous les evénements====
+INFO - 2025-10-30 20:53:59 --> Nombre d'envents trouvés: 3
+INFO - 2025-10-30 20:53:59 --> ==== Récuperation de tous les evénements====
+INFO - 2025-10-30 20:53:59 --> Nombre d'envents trouvés: 3
+INFO - 2025-10-30 21:41:14 --> ==== Récuperation de tous les evénements====
+INFO - 2025-10-30 21:41:14 --> Nombre d'envents trouvés: 3
+INFO - 2025-10-30 21:41:14 --> ==== Récuperation de tous les evénements====
+INFO - 2025-10-30 21:41:14 --> Nombre d'envents trouvés: 3
+ERROR - 2025-10-30 21:47:04 --> mysqli_sql_exception: Table 'ticket_db.reservations' doesn't exist in C:\laragon\www\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\laragon\www\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `re...', 0)
+#1 C:\laragon\www\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `re...')
+#2 C:\laragon\www\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `re...')
+#3 C:\laragon\www\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `re...', Array, false)
+#4 C:\laragon\www\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\laragon\www\system\BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 C:\laragon\www\system\Model.php(797): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\laragon\www\app\Controllers\ReservationApi.php(67): CodeIgniter\Model->insert(Array)
+#8 C:\laragon\www\system\CodeIgniter.php(933): App\Controllers\ReservationApi->create()
+#9 C:\laragon\www\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+#10 C:\laragon\www\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\laragon\www\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\laragon\www\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\laragon\www\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\laragon\www\system\rewrite.php(44): require_once('C:\\laragon\\www\\...')
+#15 {main}
+CRITICAL - 2025-10-30 21:47:04 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'ticket_db.reservations' doesn't exist
+[Method: POST, Route: ReservationApi/create]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`) VALUES (:id_event:, :id_user:, :payment_method:, :phone:, :places_reserved:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\ReservationApi.php(67): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationApi->create()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-30 21:47:04 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'ticket_db.reservations' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`) VALUES (\'12\', \'8\', \'mvola\', \'0340255218\', \'2\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`) VALUES (\'12\', \'8\', \'mvola\', \'0340255218\', \'2\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`) VALUES (:id_event:, :id_user:, :payment_method:, :phone:, :places_reserved:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\ReservationApi.php(67): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationApi->create()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-30 21:47:04 --> [Caused by] mysqli_sql_exception: Table 'ticket_db.reservations' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`) VALUES (\'12\', \'8\', \'mvola\', \'0340255218\', \'2\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`) VALUES (\'12\', \'8\', \'mvola\', \'0340255218\', \'2\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`) VALUES (\'12\', \'8\', \'mvola\', \'0340255218\', \'2\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`) VALUES (:id_event:, :id_user:, :payment_method:, :phone:, :places_reserved:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\ReservationApi.php(67): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationApi->create()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+ERROR - 2025-10-30 21:47:10 --> mysqli_sql_exception: Table 'ticket_db.reservations' doesn't exist in C:\laragon\www\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\laragon\www\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `re...', 0)
+#1 C:\laragon\www\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `re...')
+#2 C:\laragon\www\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `re...')
+#3 C:\laragon\www\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `re...', Array, false)
+#4 C:\laragon\www\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\laragon\www\system\BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 C:\laragon\www\system\Model.php(797): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\laragon\www\app\Controllers\ReservationApi.php(67): CodeIgniter\Model->insert(Array)
+#8 C:\laragon\www\system\CodeIgniter.php(933): App\Controllers\ReservationApi->create()
+#9 C:\laragon\www\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+#10 C:\laragon\www\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\laragon\www\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\laragon\www\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\laragon\www\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\laragon\www\system\rewrite.php(44): require_once('C:\\laragon\\www\\...')
+#15 {main}
+CRITICAL - 2025-10-30 21:47:10 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'ticket_db.reservations' doesn't exist
+[Method: POST, Route: ReservationApi/create]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`) VALUES (:id_event:, :id_user:, :payment_method:, :phone:, :places_reserved:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\ReservationApi.php(67): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationApi->create()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-30 21:47:10 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'ticket_db.reservations' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`) VALUES (\'12\', \'8\', \'mvola\', \'0340255218\', \'2\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`) VALUES (\'12\', \'8\', \'mvola\', \'0340255218\', \'2\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`) VALUES (:id_event:, :id_user:, :payment_method:, :phone:, :places_reserved:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\ReservationApi.php(67): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationApi->create()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-30 21:47:10 --> [Caused by] mysqli_sql_exception: Table 'ticket_db.reservations' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`) VALUES (\'12\', \'8\', \'mvola\', \'0340255218\', \'2\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`) VALUES (\'12\', \'8\', \'mvola\', \'0340255218\', \'2\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`) VALUES (\'12\', \'8\', \'mvola\', \'0340255218\', \'2\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`) VALUES (:id_event:, :id_user:, :payment_method:, :phone:, :places_reserved:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\ReservationApi.php(67): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationApi->create()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+ERROR - 2025-10-30 21:51:03 --> mysqli_sql_exception: Table 'ticket_db.reservations' doesn't exist in C:\laragon\www\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\laragon\www\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `re...', 0)
+#1 C:\laragon\www\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `re...')
+#2 C:\laragon\www\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `re...')
+#3 C:\laragon\www\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `re...', Array, false)
+#4 C:\laragon\www\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\laragon\www\system\BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 C:\laragon\www\system\Model.php(797): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\laragon\www\app\Controllers\ReservationApi.php(67): CodeIgniter\Model->insert(Array)
+#8 C:\laragon\www\system\CodeIgniter.php(933): App\Controllers\ReservationApi->create()
+#9 C:\laragon\www\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+#10 C:\laragon\www\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\laragon\www\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\laragon\www\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\laragon\www\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\laragon\www\system\rewrite.php(44): require_once('C:\\laragon\\www\\...')
+#15 {main}
+CRITICAL - 2025-10-30 21:51:03 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'ticket_db.reservations' doesn't exist
+[Method: POST, Route: ReservationApi/create]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`) VALUES (:id_event:, :id_user:, :payment_method:, :phone:, :places_reserved:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\ReservationApi.php(67): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationApi->create()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-30 21:51:03 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'ticket_db.reservations' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`) VALUES (\'12\', \'8\', \'mvola\', \'0340255218\', \'2\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`) VALUES (\'12\', \'8\', \'mvola\', \'0340255218\', \'2\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`) VALUES (:id_event:, :id_user:, :payment_method:, :phone:, :places_reserved:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\ReservationApi.php(67): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationApi->create()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-30 21:51:03 --> [Caused by] mysqli_sql_exception: Table 'ticket_db.reservations' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`) VALUES (\'12\', \'8\', \'mvola\', \'0340255218\', \'2\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`) VALUES (\'12\', \'8\', \'mvola\', \'0340255218\', \'2\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`) VALUES (\'12\', \'8\', \'mvola\', \'0340255218\', \'2\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`) VALUES (:id_event:, :id_user:, :payment_method:, :phone:, :places_reserved:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\ReservationApi.php(67): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationApi->create()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+ERROR - 2025-10-30 21:59:14 --> mysqli_sql_exception: Unknown column 'places_reserved' in 'field list' in C:\laragon\www\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\laragon\www\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `re...', 0)
+#1 C:\laragon\www\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `re...')
+#2 C:\laragon\www\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `re...')
+#3 C:\laragon\www\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `re...', Array, false)
+#4 C:\laragon\www\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\laragon\www\system\BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 C:\laragon\www\system\Model.php(797): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\laragon\www\app\Controllers\ReservationApi.php(67): CodeIgniter\Model->insert(Array)
+#8 C:\laragon\www\system\CodeIgniter.php(933): App\Controllers\ReservationApi->create()
+#9 C:\laragon\www\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+#10 C:\laragon\www\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\laragon\www\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\laragon\www\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\laragon\www\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\laragon\www\system\rewrite.php(44): require_once('C:\\laragon\\www\\...')
+#15 {main}
+CRITICAL - 2025-10-30 21:59:14 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'places_reserved' in 'field list'
+[Method: POST, Route: ReservationApi/create]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`, `amount`, `status`) VALUES (:id_event:, :id_user:, :payment_method:, :phone:, :places_reserved:, :amount:, :status:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\ReservationApi.php(67): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationApi->create()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-30 21:59:14 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'places_reserved' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`, `amount`, `status`) VALUES (\'12\', \'8\', \'mvola\', \'0340255218\', \'2\', 20000, \'pending\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`, `amount`, `status`) VALUES (\'12\', \'8\', \'mvola\', \'0340255218\', \'2\', 20000, \'pending\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`, `amount`, `status`) VALUES (:id_event:, :id_user:, :payment_method:, :phone:, :places_reserved:, :amount:, :status:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\ReservationApi.php(67): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationApi->create()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-30 21:59:14 --> [Caused by] mysqli_sql_exception: Unknown column 'places_reserved' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`, `amount`, `status`) VALUES (\'12\', \'8\', \'mvola\', \'0340255218\', \'2\', 20000, \'pending\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`, `amount`, `status`) VALUES (\'12\', \'8\', \'mvola\', \'0340255218\', \'2\', 20000, \'pending\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`, `amount`, `status`) VALUES (\'12\', \'8\', \'mvola\', \'0340255218\', \'2\', 20000, \'pending\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`, `amount`, `status`) VALUES (:id_event:, :id_user:, :payment_method:, :phone:, :places_reserved:, :amount:, :status:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\ReservationApi.php(67): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationApi->create()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+ERROR - 2025-10-30 21:59:42 --> mysqli_sql_exception: Unknown column 'amount' in 'field list' in C:\laragon\www\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\laragon\www\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `re...', 0)
+#1 C:\laragon\www\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `re...')
+#2 C:\laragon\www\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `re...')
+#3 C:\laragon\www\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `re...', Array, false)
+#4 C:\laragon\www\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\laragon\www\system\BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 C:\laragon\www\system\Model.php(797): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\laragon\www\app\Controllers\ReservationApi.php(67): CodeIgniter\Model->insert(Array)
+#8 C:\laragon\www\system\CodeIgniter.php(933): App\Controllers\ReservationApi->create()
+#9 C:\laragon\www\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+#10 C:\laragon\www\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\laragon\www\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\laragon\www\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\laragon\www\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\laragon\www\system\rewrite.php(44): require_once('C:\\laragon\\www\\...')
+#15 {main}
+CRITICAL - 2025-10-30 21:59:42 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'amount' in 'field list'
+[Method: POST, Route: ReservationApi/create]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`, `amount`, `status`) VALUES (:id_event:, :id_user:, :payment_method:, :phone:, :places_reserved:, :amount:, :status:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\ReservationApi.php(67): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationApi->create()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-30 21:59:42 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'amount' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`, `amount`, `status`) VALUES (\'12\', \'8\', \'mvola\', \'0340255218\', \'2\', 20000, \'pending\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`, `amount`, `status`) VALUES (\'12\', \'8\', \'mvola\', \'0340255218\', \'2\', 20000, \'pending\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`, `amount`, `status`) VALUES (:id_event:, :id_user:, :payment_method:, :phone:, :places_reserved:, :amount:, :status:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\ReservationApi.php(67): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationApi->create()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-30 21:59:42 --> [Caused by] mysqli_sql_exception: Unknown column 'amount' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`, `amount`, `status`) VALUES (\'12\', \'8\', \'mvola\', \'0340255218\', \'2\', 20000, \'pending\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`, `amount`, `status`) VALUES (\'12\', \'8\', \'mvola\', \'0340255218\', \'2\', 20000, \'pending\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`, `amount`, `status`) VALUES (\'12\', \'8\', \'mvola\', \'0340255218\', \'2\', 20000, \'pending\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`, `amount`, `status`) VALUES (:id_event:, :id_user:, :payment_method:, :phone:, :places_reserved:, :amount:, :status:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\ReservationApi.php(67): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationApi->create()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+ERROR - 2025-10-30 22:00:07 --> mysqli_sql_exception: Unknown column 'status' in 'field list' in C:\laragon\www\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\laragon\www\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `re...', 0)
+#1 C:\laragon\www\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `re...')
+#2 C:\laragon\www\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `re...')
+#3 C:\laragon\www\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `re...', Array, false)
+#4 C:\laragon\www\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\laragon\www\system\BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 C:\laragon\www\system\Model.php(797): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\laragon\www\app\Controllers\ReservationApi.php(67): CodeIgniter\Model->insert(Array)
+#8 C:\laragon\www\system\CodeIgniter.php(933): App\Controllers\ReservationApi->create()
+#9 C:\laragon\www\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+#10 C:\laragon\www\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\laragon\www\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\laragon\www\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\laragon\www\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\laragon\www\system\rewrite.php(44): require_once('C:\\laragon\\www\\...')
+#15 {main}
+CRITICAL - 2025-10-30 22:00:07 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'status' in 'field list'
+[Method: POST, Route: ReservationApi/create]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`, `amount`, `status`) VALUES (:id_event:, :id_user:, :payment_method:, :phone:, :places_reserved:, :amount:, :status:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\ReservationApi.php(67): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationApi->create()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-30 22:00:07 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'status' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`, `amount`, `status`) VALUES (\'12\', \'8\', \'mvola\', \'0340255218\', \'2\', 20000, \'pending\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`, `amount`, `status`) VALUES (\'12\', \'8\', \'mvola\', \'0340255218\', \'2\', 20000, \'pending\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`, `amount`, `status`) VALUES (:id_event:, :id_user:, :payment_method:, :phone:, :places_reserved:, :amount:, :status:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\ReservationApi.php(67): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationApi->create()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-30 22:00:07 --> [Caused by] mysqli_sql_exception: Unknown column 'status' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`, `amount`, `status`) VALUES (\'12\', \'8\', \'mvola\', \'0340255218\', \'2\', 20000, \'pending\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`, `amount`, `status`) VALUES (\'12\', \'8\', \'mvola\', \'0340255218\', \'2\', 20000, \'pending\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`, `amount`, `status`) VALUES (\'12\', \'8\', \'mvola\', \'0340255218\', \'2\', 20000, \'pending\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `reservations` (`id_event`, `id_user`, `payment_method`, `phone`, `places_reserved`, `amount`, `status`) VALUES (:id_event:, :id_user:, :payment_method:, :phone:, :places_reserved:, :amount:, :status:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\ReservationApi.php(67): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationApi->create()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+INFO - 2025-10-30 22:04:23 --> ==== Récuperation de tous les evénements====
+INFO - 2025-10-30 22:04:23 --> Nombre d'envents trouvés: 3
+INFO - 2025-10-30 22:04:24 --> ==== Récuperation de tous les evénements====
+INFO - 2025-10-30 22:04:24 --> Nombre d'envents trouvés: 3
+INFO - 2025-10-30 22:29:42 --> === GET PROFILE ===
+INFO - 2025-10-30 22:29:42 --> userId reçu: 8
+INFO - 2025-10-30 22:29:42 --> Utilisateur trouvé dans organizers
+INFO - 2025-10-30 22:30:20 --> ==== Récuperation de tous les evénements====
+INFO - 2025-10-30 22:30:20 --> Nombre d'envents trouvés: 3
+INFO - 2025-10-30 22:30:20 --> ==== Récuperation de tous les evénements====
+INFO - 2025-10-30 22:30:20 --> Nombre d'envents trouvés: 3
+DEBUG - 2025-10-30 22:30:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-30 22:30:30 --> ==== Récuperation de tous les evénements====
+INFO - 2025-10-30 22:30:30 --> Nombre d'envents trouvés: 3
+INFO - 2025-10-30 22:30:30 --> ==== Récuperation de tous les evénements====
+INFO - 2025-10-30 22:30:30 --> Nombre d'envents trouvés: 3
+INFO - 2025-10-30 22:30:32 --> === GET PROFILE ===
+INFO - 2025-10-30 22:30:32 --> userId reçu: 8
+INFO - 2025-10-30 22:30:32 --> Utilisateur trouvé dans organizers
+INFO - 2025-10-30 22:30:33 --> === GET PROFILE ===
+INFO - 2025-10-30 22:30:33 --> userId reçu: 8
+INFO - 2025-10-30 22:30:33 --> Utilisateur trouvé dans organizers
+INFO - 2025-10-30 22:36:37 --> === GET PROFILE ===
+INFO - 2025-10-30 22:36:37 --> userId reçu: 8
+INFO - 2025-10-30 22:36:37 --> Utilisateur trouvé dans organizers
+INFO - 2025-10-30 22:37:05 --> === GET PROFILE ===
+INFO - 2025-10-30 22:37:05 --> userId reçu: 8
+INFO - 2025-10-30 22:37:05 --> Utilisateur trouvé dans organizers
+INFO - 2025-10-30 22:37:05 --> === GET PROFILE ===
+INFO - 2025-10-30 22:37:05 --> userId reçu: 8
+INFO - 2025-10-30 22:37:05 --> Utilisateur trouvé dans organizers
+DEBUG - 2025-10-30 22:37:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-30 22:37:13 --> ==== Récuperation de tous les evénements====
+INFO - 2025-10-30 22:37:13 --> Nombre d'envents trouvés: 3
+INFO - 2025-10-30 22:37:13 --> ==== Récuperation de tous les evénements====
+INFO - 2025-10-30 22:37:13 --> Nombre d'envents trouvés: 3
+INFO - 2025-10-30 22:37:15 --> === GET PROFILE ===
+INFO - 2025-10-30 22:37:15 --> userId reçu: 8
+INFO - 2025-10-30 22:37:15 --> Utilisateur trouvé dans organizers
+INFO - 2025-10-30 22:37:15 --> === GET PROFILE ===
+INFO - 2025-10-30 22:37:15 --> userId reçu: 8
+INFO - 2025-10-30 22:37:15 --> Utilisateur trouvé dans organizers
+INFO - 2025-10-30 22:42:55 --> ==== Récuperation de tous les evénements====
+INFO - 2025-10-30 22:42:55 --> Nombre d'envents trouvés: 3
+INFO - 2025-10-30 22:42:55 --> ==== Récuperation de tous les evénements====
+INFO - 2025-10-30 22:42:55 --> Nombre d'envents trouvés: 3
+DEBUG - 2025-10-30 22:43:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-30 22:43:01 --> ==== Récuperation de tous les evénements====
+INFO - 2025-10-30 22:43:01 --> Nombre d'envents trouvés: 3
+INFO - 2025-10-30 22:43:01 --> ==== Récuperation de tous les evénements====
+INFO - 2025-10-30 22:43:01 --> Nombre d'envents trouvés: 3
+INFO - 2025-10-30 22:43:03 --> === GET PROFILE ===
+INFO - 2025-10-30 22:43:03 --> userId reçu: 8
+INFO - 2025-10-30 22:43:03 --> userType reçu: user
+INFO - 2025-10-30 22:43:03 --> Client trouvé
+INFO - 2025-10-30 22:43:03 --> === GET PROFILE ===
+INFO - 2025-10-30 22:43:03 --> userId reçu: 8
+INFO - 2025-10-30 22:43:03 --> userType reçu: user
+INFO - 2025-10-30 22:43:03 --> Client trouvé
+INFO - 2025-10-30 22:43:06 --> ==== Récuperation de tous les evénements====
+INFO - 2025-10-30 22:43:06 --> Nombre d'envents trouvés: 3
+INFO - 2025-10-30 22:43:06 --> ==== Récuperation de tous les evénements====
+INFO - 2025-10-30 22:43:06 --> Nombre d'envents trouvés: 3
+INFO - 2025-10-30 22:43:08 --> === GET PROFILE ===
+INFO - 2025-10-30 22:43:08 --> userId reçu: 8
+INFO - 2025-10-30 22:43:08 --> userType reçu: user
+INFO - 2025-10-30 22:43:08 --> Client trouvé
+INFO - 2025-10-30 22:43:08 --> === GET PROFILE ===
+INFO - 2025-10-30 22:43:08 --> userId reçu: 8
+INFO - 2025-10-30 22:43:08 --> userType reçu: user
+INFO - 2025-10-30 22:43:08 --> Client trouvé
+INFO - 2025-10-30 22:43:44 --> === UPDATE PROFILE ===
+INFO - 2025-10-30 22:43:44 --> Données reçues: Array
+(
+    [userId] => 8
+    [userType] => user
+    [nom] => MIKE
+    [prenom] => Mie
+    [telephone] => 0201457784
+    [email] => Mie@gmail.com
+    [pays] => Madagascar
+    [ville] => Antananarivo
+    [codePostal] => 302
+    [domicile] => ANOSIZATO
+)
+
+INFO - 2025-10-30 22:43:44 --> userId: 8, userType: user
+INFO - 2025-10-30 22:43:44 --> Recherche dans users
+INFO - 2025-10-30 22:43:44 --> Données à mettre à jour: Array
+(
+    [nom] => MIKE
+    [prenom] => Mie
+    [telephone] => 0201457784
+    [email] => Mie@gmail.com
+    [pays] => Madagascar
+    [ville] => Antananarivo
+    [code_postal] => 302
+    [domicile] => ANOSIZATO
+)
+
+INFO - 2025-10-30 22:43:44 --> Profil mis à jour avec succès
+INFO - 2025-10-30 22:43:47 --> ==== Récuperation de tous les evénements====
+INFO - 2025-10-30 22:43:47 --> Nombre d'envents trouvés: 3
+INFO - 2025-10-30 22:43:47 --> ==== Récuperation de tous les evénements====
+INFO - 2025-10-30 22:43:47 --> Nombre d'envents trouvés: 3
+INFO - 2025-10-30 22:43:48 --> === GET PROFILE ===
+INFO - 2025-10-30 22:43:48 --> userId reçu: 8
+INFO - 2025-10-30 22:43:48 --> userType reçu: user
+INFO - 2025-10-30 22:43:48 --> Client trouvé
+INFO - 2025-10-30 22:43:48 --> === GET PROFILE ===
+INFO - 2025-10-30 22:43:48 --> userId reçu: 8
+INFO - 2025-10-30 22:43:48 --> userType reçu: user
+INFO - 2025-10-30 22:43:49 --> Client trouvé
+INFO - 2025-10-30 22:45:50 --> === GET PROFILE ===
+INFO - 2025-10-30 22:45:50 --> userId reçu: 8
+INFO - 2025-10-30 22:45:50 --> userType reçu: user
+INFO - 2025-10-30 22:45:50 --> Client trouvé
+INFO - 2025-10-30 22:45:51 --> === GET PROFILE ===
+INFO - 2025-10-30 22:45:51 --> userId reçu: 8
+INFO - 2025-10-30 22:45:51 --> userType reçu: user
+INFO - 2025-10-30 22:45:51 --> Client trouvé
+INFO - 2025-10-30 22:46:00 --> === UPDATE PROFILE ===
+INFO - 2025-10-30 22:46:00 --> Données reçues: Array
+(
+    [userId] => 8
+    [userType] => user
+    [nom] => MIKE
+    [prenom] => Mie
+    [telephone] => 0201457784
+    [email] => Mie@gmail.com
+    [pays] => Madagascar
+    [ville] => Antananarivo
+    [codePostal] => 101
+    [domicile] => ANOSIZATO
+)
+
+INFO - 2025-10-30 22:46:00 --> userId: 8, userType: user
+INFO - 2025-10-30 22:46:00 --> Recherche dans users
+INFO - 2025-10-30 22:46:00 --> Données à mettre à jour: Array
+(
+    [nom] => MIKE
+    [prenom] => Mie
+    [telephone] => 0201457784
+    [email] => Mie@gmail.com
+    [pays] => Madagascar
+    [ville] => Antananarivo
+    [code_postal] => 101
+    [domicile] => ANOSIZATO
+)
+
+INFO - 2025-10-30 22:46:00 --> Profil mis à jour avec succès
+DEBUG - 2025-10-30 22:46:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-30 22:46:21 --> ==== Récuperation de tous les evénements====
+INFO - 2025-10-30 22:46:21 --> Nombre d'envents trouvés: 3
+INFO - 2025-10-30 22:46:21 --> ==== Récuperation de tous les evénements====
+INFO - 2025-10-30 22:46:21 --> Nombre d'envents trouvés: 3
+INFO - 2025-10-30 23:07:37 --> ==== Récuperation de tous les evénements====
+INFO - 2025-10-30 23:07:37 --> Nombre d'envents trouvés: 3
+INFO - 2025-10-30 23:07:37 --> ==== Récuperation de tous les evénements====
+INFO - 2025-10-30 23:07:37 --> Nombre d'envents trouvés: 3
+CRITICAL - 2025-10-30 23:08:12 --> ErrorException: Undefined array key "nom"
+[Method: POST, Route: ReservationApi/userReservations]
+in APPPATH\Controllers\ReservationApi.php on line 124.
+ 1 APPPATH\Controllers\ReservationApi.php(124): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nom"', 'C:\\laragon\\www\\app\\Controllers\\ReservationApi.php', 124)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationApi->userReservations()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-30 23:08:12 --> ErrorException: Undefined array key "nom"
+[Method: POST, Route: ReservationApi/userReservations]
+in APPPATH\Controllers\ReservationApi.php on line 124.
+ 1 APPPATH\Controllers\ReservationApi.php(124): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nom"', 'C:\\laragon\\www\\app\\Controllers\\ReservationApi.php', 124)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationApi->userReservations()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+INFO - 2025-10-30 23:08:15 --> === GET PROFILE ===
+INFO - 2025-10-30 23:08:15 --> userId reçu: 8
+INFO - 2025-10-30 23:08:15 --> userType reçu: user
+INFO - 2025-10-30 23:08:15 --> Client trouvé
+INFO - 2025-10-30 23:08:15 --> === GET PROFILE ===
+INFO - 2025-10-30 23:08:15 --> userId reçu: 8
+INFO - 2025-10-30 23:08:15 --> userType reçu: user
+INFO - 2025-10-30 23:08:15 --> Client trouvé
+CRITICAL - 2025-10-30 23:08:17 --> ErrorException: Undefined array key "nom"
+[Method: POST, Route: ReservationApi/userReservations]
+in APPPATH\Controllers\ReservationApi.php on line 124.
+ 1 APPPATH\Controllers\ReservationApi.php(124): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nom"', 'C:\\laragon\\www\\app\\Controllers\\ReservationApi.php', 124)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationApi->userReservations()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-30 23:08:17 --> ErrorException: Undefined array key "nom"
+[Method: POST, Route: ReservationApi/userReservations]
+in APPPATH\Controllers\ReservationApi.php on line 124.
+ 1 APPPATH\Controllers\ReservationApi.php(124): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nom"', 'C:\\laragon\\www\\app\\Controllers\\ReservationApi.php', 124)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationApi->userReservations()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+INFO - 2025-10-30 23:10:02 --> === GET PROFILE ===
+INFO - 2025-10-30 23:10:02 --> userId reçu: 8
+INFO - 2025-10-30 23:10:02 --> userType reçu: user
+INFO - 2025-10-30 23:10:02 --> Client trouvé
+INFO - 2025-10-30 23:10:02 --> === GET PROFILE ===
+INFO - 2025-10-30 23:10:02 --> userId reçu: 8
+INFO - 2025-10-30 23:10:02 --> userType reçu: user
+INFO - 2025-10-30 23:10:02 --> Client trouvé
+INFO - 2025-10-30 23:10:03 --> ==== Récuperation de tous les evénements====
+INFO - 2025-10-30 23:10:03 --> Nombre d'envents trouvés: 3
+INFO - 2025-10-30 23:10:03 --> ==== Récuperation de tous les evénements====
+INFO - 2025-10-30 23:10:03 --> Nombre d'envents trouvés: 3
+CRITICAL - 2025-10-30 23:10:08 --> ErrorException: Undefined array key "nom"
+[Method: POST, Route: ReservationApi/userReservations]
+in APPPATH\Controllers\ReservationApi.php on line 124.
+ 1 APPPATH\Controllers\ReservationApi.php(124): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nom"', 'C:\\laragon\\www\\app\\Controllers\\ReservationApi.php', 124)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationApi->userReservations()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-30 23:10:08 --> ErrorException: Undefined array key "nom"
+[Method: POST, Route: ReservationApi/userReservations]
+in APPPATH\Controllers\ReservationApi.php on line 124.
+ 1 APPPATH\Controllers\ReservationApi.php(124): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nom"', 'C:\\laragon\\www\\app\\Controllers\\ReservationApi.php', 124)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationApi->userReservations()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-30 23:13:44 --> ErrorException: Undefined array key "nom"
+[Method: POST, Route: ReservationApi/userReservations]
+in APPPATH\Controllers\ReservationApi.php on line 132.
+ 1 APPPATH\Controllers\ReservationApi.php(132): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nom"', 'C:\\laragon\\www\\app\\Controllers\\ReservationApi.php', 132)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationApi->userReservations()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-30 23:13:44 --> ErrorException: Undefined array key "nom"
+[Method: POST, Route: ReservationApi/userReservations]
+in APPPATH\Controllers\ReservationApi.php on line 132.
+ 1 APPPATH\Controllers\ReservationApi.php(132): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nom"', 'C:\\laragon\\www\\app\\Controllers\\ReservationApi.php', 132)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationApi->userReservations()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+INFO - 2025-10-30 23:15:04 --> === GET PROFILE ===
+INFO - 2025-10-30 23:15:04 --> userId reçu: 8
+INFO - 2025-10-30 23:15:04 --> userType reçu: user
+INFO - 2025-10-30 23:15:04 --> Client trouvé
+INFO - 2025-10-30 23:15:04 --> === GET PROFILE ===
+INFO - 2025-10-30 23:15:04 --> userId reçu: 8
+INFO - 2025-10-30 23:15:04 --> userType reçu: user
+INFO - 2025-10-30 23:15:04 --> Client trouvé
+INFO - 2025-10-30 23:15:06 --> ==== Récuperation de tous les evénements====
+INFO - 2025-10-30 23:15:06 --> Nombre d'envents trouvés: 3
+INFO - 2025-10-30 23:15:06 --> ==== Récuperation de tous les evénements====
+INFO - 2025-10-30 23:15:06 --> Nombre d'envents trouvés: 3
+INFO - 2025-10-30 23:15:07 --> === GET PROFILE ===
+INFO - 2025-10-30 23:15:07 --> userId reçu: 8
+INFO - 2025-10-30 23:15:07 --> userType reçu: user
+INFO - 2025-10-30 23:15:08 --> Client trouvé
+INFO - 2025-10-30 23:15:08 --> === GET PROFILE ===
+INFO - 2025-10-30 23:15:08 --> userId reçu: 8
+INFO - 2025-10-30 23:15:08 --> userType reçu: user
+INFO - 2025-10-30 23:15:08 --> Client trouvé
+INFO - 2025-10-30 23:15:11 --> ==== Récuperation de tous les evénements====
+INFO - 2025-10-30 23:15:11 --> Nombre d'envents trouvés: 3
+INFO - 2025-10-30 23:15:11 --> ==== Récuperation de tous les evénements====
+INFO - 2025-10-30 23:15:11 --> Nombre d'envents trouvés: 3
+INFO - 2025-10-30 23:15:17 --> === GET PROFILE ===
+INFO - 2025-10-30 23:15:17 --> userId reçu: 8
+INFO - 2025-10-30 23:15:17 --> userType reçu: user
+INFO - 2025-10-30 23:15:17 --> Client trouvé
+INFO - 2025-10-30 23:15:17 --> === GET PROFILE ===
+INFO - 2025-10-30 23:15:17 --> userId reçu: 8
+INFO - 2025-10-30 23:15:17 --> userType reçu: user
+INFO - 2025-10-30 23:15:17 --> Client trouvé
+DEBUG - 2025-10-30 23:16:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-10-30 23:16:24 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 23:16:24 --> Evénement trouvés: 3
+INFO - 2025-10-30 23:16:24 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 23:16:24 --> Evénement trouvés: 3
+INFO - 2025-10-30 23:16:34 --> === GET PROFILE ===
+INFO - 2025-10-30 23:16:34 --> userId reçu: 9
+INFO - 2025-10-30 23:16:34 --> userType reçu: organizer
+INFO - 2025-10-30 23:16:34 --> Organisateur trouvé
+INFO - 2025-10-30 23:16:34 --> === GET PROFILE ===
+INFO - 2025-10-30 23:16:34 --> userId reçu: 9
+INFO - 2025-10-30 23:16:34 --> userType reçu: organizer
+INFO - 2025-10-30 23:16:34 --> Organisateur trouvé
+INFO - 2025-10-30 23:16:38 --> === GET PROFILE ===
+INFO - 2025-10-30 23:16:38 --> userId reçu: 9
+INFO - 2025-10-30 23:16:38 --> userType reçu: organizer
+INFO - 2025-10-30 23:16:38 --> Organisateur trouvé
+INFO - 2025-10-30 23:16:38 --> === GET PROFILE ===
+INFO - 2025-10-30 23:16:38 --> userId reçu: 9
+INFO - 2025-10-30 23:16:38 --> userType reçu: organizer
+INFO - 2025-10-30 23:16:38 --> Organisateur trouvé
+INFO - 2025-10-30 23:16:40 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 23:16:40 --> Evénement trouvés: 3
+INFO - 2025-10-30 23:16:41 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 23:16:41 --> Evénement trouvés: 3
+INFO - 2025-10-30 23:16:43 --> === GET PROFILE ===
+INFO - 2025-10-30 23:16:43 --> userId reçu: 9
+INFO - 2025-10-30 23:16:43 --> userType reçu: organizer
+INFO - 2025-10-30 23:16:43 --> Organisateur trouvé
+INFO - 2025-10-30 23:16:43 --> === GET PROFILE ===
+INFO - 2025-10-30 23:16:43 --> userId reçu: 9
+INFO - 2025-10-30 23:16:43 --> userType reçu: organizer
+INFO - 2025-10-30 23:16:43 --> Organisateur trouvé
+INFO - 2025-10-30 23:19:08 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 23:19:08 --> Evénement trouvés: 3
+INFO - 2025-10-30 23:19:08 --> ==== Récuperation d'un evénement par son id ====
+INFO - 2025-10-30 23:19:08 --> Evénement trouvés: 3
+ERROR - 2025-10-30 23:45:15 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ')
+ORDER BY `created_at` DESC' at line 3 in C:\laragon\www\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\laragon\www\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\laragon\www\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\laragon\www\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\laragon\www\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\laragon\www\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\laragon\www\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\laragon\www\app\Controllers\ReservationApi.php(167): CodeIgniter\BaseModel->findAll()
+#7 C:\laragon\www\system\CodeIgniter.php(933): App\Controllers\ReservationApi->organizerReservations()
+#8 C:\laragon\www\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+#9 C:\laragon\www\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\laragon\www\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\laragon\www\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\laragon\www\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\laragon\www\system\rewrite.php(44): require_once('C:\\laragon\\www\\...')
+#14 {main}
+CRITICAL - 2025-10-30 23:45:15 --> CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ')
+ORDER BY `created_at` DESC' at line 3
+[Method: POST, Route: ReservationApi/organizerReservations]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `reservations`
+WHERE `id_event` IN :id_event:
+ORDER BY `created_at` DESC', [...], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\ReservationApi.php(167): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationApi->organizerReservations()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-30 23:45:15 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ')
+ORDER BY `created_at` DESC' at line 3
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `reservations`
+WHERE `id_event` IN ()
+ORDER BY `created_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `reservations`
+WHERE `id_event` IN ()
+ORDER BY `created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `reservations`
+WHERE `id_event` IN :id_event:
+ORDER BY `created_at` DESC', [...], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\ReservationApi.php(167): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationApi->organizerReservations()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-30 23:45:15 --> [Caused by] mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ')
+ORDER BY `created_at` DESC' at line 3
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `reservations`
+WHERE `id_event` IN ()
+ORDER BY `created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `reservations`
+WHERE `id_event` IN ()
+ORDER BY `created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `reservations`
+WHERE `id_event` IN ()
+ORDER BY `created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `reservations`
+WHERE `id_event` IN :id_event:
+ORDER BY `created_at` DESC', [...], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\ReservationApi.php(167): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationApi->organizerReservations()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+ERROR - 2025-10-30 23:45:16 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ')
+ORDER BY `created_at` DESC' at line 3 in C:\laragon\www\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\laragon\www\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\laragon\www\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\laragon\www\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\laragon\www\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\laragon\www\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\laragon\www\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\laragon\www\app\Controllers\ReservationApi.php(167): CodeIgniter\BaseModel->findAll()
+#7 C:\laragon\www\system\CodeIgniter.php(933): App\Controllers\ReservationApi->organizerReservations()
+#8 C:\laragon\www\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+#9 C:\laragon\www\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\laragon\www\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\laragon\www\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\laragon\www\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\laragon\www\system\rewrite.php(44): require_once('C:\\laragon\\www\\...')
+#14 {main}
+CRITICAL - 2025-10-30 23:45:16 --> CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ')
+ORDER BY `created_at` DESC' at line 3
+[Method: POST, Route: ReservationApi/organizerReservations]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `reservations`
+WHERE `id_event` IN :id_event:
+ORDER BY `created_at` DESC', [...], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\ReservationApi.php(167): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationApi->organizerReservations()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-30 23:45:16 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ')
+ORDER BY `created_at` DESC' at line 3
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `reservations`
+WHERE `id_event` IN ()
+ORDER BY `created_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `reservations`
+WHERE `id_event` IN ()
+ORDER BY `created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `reservations`
+WHERE `id_event` IN :id_event:
+ORDER BY `created_at` DESC', [...], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\ReservationApi.php(167): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationApi->organizerReservations()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')
+CRITICAL - 2025-10-30 23:45:16 --> [Caused by] mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ')
+ORDER BY `created_at` DESC' at line 3
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `reservations`
+WHERE `id_event` IN ()
+ORDER BY `created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `reservations`
+WHERE `id_event` IN ()
+ORDER BY `created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `reservations`
+WHERE `id_event` IN ()
+ORDER BY `created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `reservations`
+WHERE `id_event` IN :id_event:
+ORDER BY `created_at` DESC', [...], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\ReservationApi.php(167): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ReservationApi->organizerReservations()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ReservationApi))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\public\\index.php')

@@ -180,48 +180,190 @@ use CodeIgniter\API\ResponseTrait;
       }
    }  
 
-
     /**
-     * Mettre à jour le profil de l'utilisateur connecté
+     * Récupérer le profil de l'utilisateur connecté
+     * Utilise le userType pour savoir dans quelle table chercher
      */
-    public function updateProfile()
+    public function getProfile()
     {
-       $userId = $this->request->getPost('userId');
-       
+        $userId = $this->request->getGet('userId');
+        $userType = $this->request->getGet('userType'); // IMPORTANT: récupérer le userType
+        
+        log_message('info', '=== GET PROFILE ===');
+        log_message('info', 'userId reçu: ' . $userId);
+        log_message('info', 'userType reçu: ' . $userType);
+        
         if (!$userId) {
-            return $this->failUnauthorized('Vous devez être connecté.');
-        }
-
-        $data = $this->request->getJSON(true);
-
-        $userModel = new UserModel();
-
-        // Vérifier si l’utilisateur existe
-        $user = $userModel->find($userId);
-        if (!$user) {
-            return $this->failNotFound('Utilisateur introuvable.');
-        }
-
-        // Champs autorisés à être modifiés
-        $updateData = [
-            'nom' => $data['nom'] ?? $user['nom'],
-            'prenom' => $data['prenom'] ?? $user['prenom'],
-            'telephone' => $data['telephone'] ?? $user['telephone'],
-            'email' => $data['email'] ?? $user['email'],
-            'pays' => $data['pays'] ?? $user['pays'],
-            'ville' => $data['ville'] ?? $user['ville'],
-            'code_postal' => $data['codePostal'] ?? $user['code_postal'],
-            'domicile' => $data['domicile'] ?? $user['domicile'],
-        ];
-
-        if ($userModel->update($userId, $updateData)) {
-            return $this->respondUpdated([
-                'message' => 'Profil mis à jour avec succès.',
-                'user' => $userModel->find($userId)
+            return $this->response->setStatusCode(401)->setJSON([
+                'success' => false,
+                'message' => 'Vous devez être connecté.'
             ]);
         }
 
-        return $this->failValidationErrors($userModel->errors());
+        // Chercher dans la bonne table selon le userType
+        if ($userType === 'organizer') {
+            // C'est un organisateur
+            $orgModel = new OrgModel();
+            $user = $orgModel->find($userId);
+            
+            if ($user) {
+                log_message('info', 'Organisateur trouvé');
+                unset($user['password']);
+                
+                return $this->response->setStatusCode(200)->setJSON([
+                    'status' => 'success',
+                    'message' => 'Profil récupéré avec succès.',
+                    'user' => $user,
+                    'user_type' => 'organizer'
+                ]);
+            }
+        } else {
+            // C'est un client (user)
+            $userModel = new UserModel();
+            $user = $userModel->find($userId);
+            
+            if ($user) {
+                log_message('info', 'Client trouvé');
+                unset($user['password']);
+                
+                return $this->response->setStatusCode(200)->setJSON([
+                    'status' => 'success',
+                    'message' => 'Profil récupéré avec succès.',
+                    'user' => $user,
+                    'user_type' => 'user'
+                ]);
+            }
+        }
+        
+        // Pas trouvé
+        log_message('error', 'Utilisateur NON trouvé avec ID: ' . $userId . ' et type: ' . $userType);
+        return $this->response->setStatusCode(404)->setJSON([
+            'success' => false,
+            'message' => 'Utilisateur introuvable.'
+        ]);
+    }
+
+    /**
+     * Mettre à jour le profil de l'utilisateur connecté
+     * Utilise le userType pour savoir dans quelle table mettre à jour
+     */
+    public function updateProfile()
+    {
+        $input = $this->request->getBody();
+        $data = json_decode($input, true);
+        
+        log_message('info', '=== UPDATE PROFILE ===');
+        log_message('info', 'Données reçues: ' . print_r($data, true));
+        
+        if (json_last_error() !== JSON_ERROR_NONE) {
+            return $this->response->setStatusCode(400)->setJSON([
+                'success' => false,
+                'message' => 'Format JSON invalide.'
+            ]);
+        }
+        
+        $userId = $data['userId'] ?? null;
+        $userType = $data['userType'] ?? null; // IMPORTANT: récupérer le userType
+        
+        if (!$userId) {
+            return $this->response->setStatusCode(401)->setJSON([
+                'success' => false,
+                'message' => 'Vous devez être connecté.'
+            ]);
+        }
+
+        log_message('info', 'userId: ' . $userId . ', userType: ' . $userType);
+
+        // Sélectionner le bon modèle selon le userType
+        $userModel = null;
+        $user = null;
+        
+        if ($userType === 'organizer') {
+            $userModel = new OrgModel();
+            $user = $userModel->find($userId);
+            log_message('info', 'Recherche dans organizers');
+        } else {
+            $userModel = new UserModel();
+            $user = $userModel->find($userId);
+            log_message('info', 'Recherche dans users');
+        }
+        
+        if (!$user || !$userModel) {
+            log_message('error', 'Utilisateur introuvable');
+            return $this->response->setStatusCode(404)->setJSON([
+                'success' => false,
+                'message' => 'Utilisateur introuvable.'
+            ]);
+        }
+
+        // Préparer les données à mettre à jour
+        $updateData = [];
+        
+        if (isset($data['nom'])) {
+            $updateData['nom'] = $data['nom'];
+        }
+        if (isset($data['prenom'])) {
+            $updateData['prenom'] = $data['prenom'];
+        }
+        if (isset($data['telephone'])) {
+            $updateData['telephone'] = $data['telephone'];
+        }
+        if (isset($data['email'])) {
+            // Vérifier que l'email n'est pas déjà utilisé
+            $tableName = ($userType === 'organizer') ? 'organizers' : 'users';
+            $primaryKey = ($userType === 'organizer') ? 'id_o' : 'id';
+            
+            $existingUser = $userModel->where('email', $data['email'])
+                                      ->where($primaryKey . ' !=', $userId)
+                                      ->first();
+            
+            if ($existingUser) {
+                return $this->response->setStatusCode(409)->setJSON([
+                    'success' => false,
+                    'message' => 'Cet email est déjà utilisé.'
+                ]);
+            }
+            $updateData['email'] = $data['email'];
+        }
+        if (isset($data['pays'])) {
+            $updateData['pays'] = $data['pays'];
+        }
+        if (isset($data['ville'])) {
+            $updateData['ville'] = $data['ville'];
+        }
+        if (isset($data['codePostal'])) {
+            $updateData['code_postal'] = $data['codePostal'];
+        }
+        if (isset($data['domicile'])) {
+            $updateData['domicile'] = $data['domicile'];
+        }
+
+        log_message('info', 'Données à mettre à jour: ' . print_r($updateData, true));
+
+        // Effectuer la mise à jour
+        if ($userModel->update($userId, $updateData)) {
+            $updatedUser = $userModel->find($userId);
+            unset($updatedUser['password']);
+            
+            log_message('info', 'Profil mis à jour avec succès');
+            
+            return $this->response->setStatusCode(200)->setJSON([
+                'status' => 'success',
+                'message' => 'Profil mis à jour avec succès.',
+                'user' => $updatedUser,
+                'user_type' => $userType
+            ]);
+        }
+
+        // Si la mise à jour échoue
+        $errors = $userModel->errors();
+        log_message('error', 'Erreur de mise à jour: ' . print_r($errors, true));
+        
+        return $this->response->setStatusCode(500)->setJSON([
+            'success' => false,
+            'message' => 'Erreur lors de la mise à jour du profil.',
+            'errors' => $errors
+        ]);
     }
 
  } 

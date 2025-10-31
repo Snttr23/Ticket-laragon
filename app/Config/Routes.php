@@ -14,23 +14,39 @@ $routes->post('Api/loginUsr', 'Api::loginUsr');
 $routes->post('Api/loginOrg', 'Api::loginOrg');
 
  $routes->post('EventsApi/createEvent', 'EventsApi::createEvent');//route pour la creation d'evênements 
-$routes->post('EventsApi/getAllEvents', 'EventsApi::getAllEvents');//Route pour l'affichage de toutes les evênements
+$routes->get('EventsApi/getAllEvents', 'EventsApi::getAllEvents');//Route pour l'affichage de toutes les evênements
 $routes->get('EventsApi/getEventByOrganizer', 'EventsApi::getEventByOrganizer');//Route pour l'affichage des evênements d'un organisateur
 
-$routes->post('ReservationApi/create', 'ReservationApi::create');//Creation d'un reservation
-$routes->get('ReservationApi/userReservations', 'ReservationApi::userReservations');//Afficher liste des reservation d'un client
-$routes->get('ReservationApi/organizerReservations', 'ReservationApi::organizerReservations');
+
+
+    
+    // Routes pour les réservations
+    $routes->post('ReservationApi/create', 'ReservationApi::create');
+    $routes->post('ReservationApi/userReservations', 'ReservationApi::userReservations');
+    $routes->post('ReservationApi/organizerReservations', 'ReservationApi::organizerReservations');
+    $routes->post('ReservationApi/show/(:num)', 'ReservationApi::show/$1');
+    $routes->post('ReservationApi/cancel/(:num)', 'ReservationApi::cancel/$1');
+    
+
+
 
 // $routes->get('ReservationApi/eventReservations/(:num)', 'ReservationApi::eventReservations/$1');
 
-$routes->put('Api/updateProfile', 'Api::updateProfile');
+$routes->post('Api/updateProfile', 'Api::updateProfile');
+$routes->get('Api/getProfile', 'Api::getProfile');
+
+
 // Route pour la modification : PUT /api/events/12
-$routes->put('events/(:num)', 'EventController::update/$1'); 
+$routes->post('EventsApi/update/(:num)', 'EventsApi::update/$1'); 
 // Route pour la suppression : DELETE /api/events/12
-$routes->delete('events/(:num)', 'EventController::delete/$1'); 
+$routes->delete('EventsApi/delete/(:num)', 'EventsApi::delete/$1'); 
 // (:num) capture l'ID numérique et le passe à la fonction delete($eventId)
 
 
 
 
 // $routes->post('Api/createEvent', 'Api::createEvent');
+
+
+
+
